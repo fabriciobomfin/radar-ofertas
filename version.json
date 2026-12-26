@@ -1,12 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "3.2",
+  "versionCode": 7,
+  "versionName": "3.3",
   "apkUrl": "https://raw.githubusercontent.com/fabriciobomfin/radar-ofertas/main/radar-ofertas.apk.b64",
-  "sha256": "ff387e770160e107361223af741f68c32a06892c7b2b5f646027bebfdcb916f0",
+  "sha256": "515e4a894360779363843114cf8fe7e64bb78435b7b51e68f948457b127e3b28",
+  "sizeBytes": 83858,
   "notes": [
-    "Atualização detectada sozinha, com pergunta na tela para atualizar",
-    "Cartões sem sobreposição e melhor encaixados com fonte grande",
-    "Animações e transições suaves em todo o aplicativo",
-    "Filtro de status sem corte e mensagens mais claras"
+    "30 melhorias: visual mais limpo e hierarquia mais forte",
+    "Comparar duas ofertas, marca pessoal e filtro por nota mínima",
+    "Ordenar por preço, melhor oferta no topo e relatório completo",
+    "Toque longo favorita, posição da lista preservada e mais ajustes"
   ]
 }
