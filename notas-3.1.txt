@@ -1,0 +1,4 @@
+Nota em anel e selo de destaque nas melhores ofertas
+Filtro por status e contagem de ofertas na tela inicial
+Progresso do monitoramento com os dias marcados
+Notificação de atualização silenciosa, sem interromper você

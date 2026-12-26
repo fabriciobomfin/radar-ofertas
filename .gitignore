@@ -1,0 +1,7 @@
+# Nunca publicar a chave de assinatura nem artefatos de compilação
+radar-release.keystore
+*.keystore
+build/
+*.apk
+*.idsig
+repo/

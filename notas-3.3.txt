@@ -1,0 +1,4 @@
+30 melhorias: visual mais limpo e hierarquia mais forte
+Comparar duas ofertas, marca pessoal e filtro por nota mínima
+Ordenar por preço, melhor oferta no topo e relatório completo
+Toque longo favorita, posição da lista preservada e mais ajustes

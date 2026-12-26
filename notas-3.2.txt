@@ -1,0 +1,4 @@
+Atualização detectada sozinha, com pergunta na tela para atualizar
+Cartões sem sobreposição e melhor encaixados com fonte grande
+Animações e transições suaves em todo o aplicativo
+Filtro de status sem corte e mensagens mais claras
