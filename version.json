@@ -1,0 +1,12 @@
+{
+  "versionCode": 5,
+  "versionName": "3.1",
+  "apkUrl": "https://raw.githubusercontent.com/fabriciobomfin/radar-ofertas/main/radar-ofertas.apk.b64",
+  "sha256": "7b525041c23f1e59ec1f30024912f2640d06472cad19ffae69efb34910d3ddf3",
+  "notes": [
+    "Nota em anel e selo de destaque nas melhores ofertas",
+    "Filtro por status e contagem de ofertas na tela inicial",
+    "Progresso do monitoramento com os dias marcados",
+    "Notificação de atualização silenciosa, sem interromper você"
+  ]
+}
