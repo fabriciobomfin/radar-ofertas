@@ -15,7 +15,7 @@
   {
    "data": "2026-12-27",
    "dia": 2,
-   "resumo": "Dia 2 (27/12/2026): único anúncio novo do lote foi do Minibooks Patamundo, iniciado hoje (9→10, 10/10 em vídeo). Kit Berçário caiu 18→17 (saiu 1 de 09/12). Manual Mecânico continua zerado (confirmado em 2 rotas; página e checkout no ar). Geladinhos finalmente lido por completo pelo filtro picolés: 8, igual ao Dia 0, completo mantém R$27,90. Estáveis e idênticos ao Dia 1: Engenhocas 19, Moldes 27, Apostila Contagem 14, Fichas Odonto 19, Portal 30 representados (paginação travada, ~4-5 sem ler) e Luminárias 8. Nenhum anúncio iniciado em 26/12 em nenhuma das 10. Todas as páginas no ar, preços iguais e checkouts abrindo."
+   "resumo": "Dia 2 (27/12/2026): único anúncio novo do lote foi do Minibooks Patamundo, iniciado hoje (9→10, 10/10 em vídeo). Kit Berçário caiu 18→17 (saiu 1 de 09/12). Manual Mecânico continua zerado (confirmado em 2 rotas; página e checkout no ar). Geladinhos finalmente lido por completo pelo filtro picolés: 8, igual ao Dia 0, completo mantém R$27,90. Estáveis e idênticos ao Dia 1: Engenhocas 19, Moldes 27, Apostila Contagem 14, Fichas Odonto 19, Portal 30 representados (paginação travada, ~4-5 sem ler) e Luminárias 8. Nenhum anúncio iniciado em 26/12 em nenhuma das 10. Todas as páginas no ar, preços iguais e checkouts abrindo. Conferência do lote de 26/12 em 27/12: Caminhões 18→21 e Química 21→21 com anúncios novos hoje; Hidroginástica 13→20 por anúncios de 26/12; estáveis Caixa da Psicopedagoga 22, Código Penal 11 e Estudos Bíblicos 13; caindo Mostra Literária 29→26, Slides de Inglês 20→16, Sem Tela 11→9 (checkout Kirvano bloqueado neste navegador) e Retrato em Crochê 14→11. Páginas no ar, preços iguais."
   }
  ],
  "ofertas": [
@@ -448,7 +448,7 @@
    "nome": "Projeto Mostra Literária Encantada",
    "detalhe": "Patricia Silva Santos",
    "nota": 85,
-   "anunciosProduto": 29,
+   "anunciosProduto": 26,
    "anunciosAnunciante": "29",
    "videos": 19,
    "maisAntigo": "14/12/2026",
@@ -464,12 +464,18 @@
    ],
    "riscos": "Sazonalidade escolar, 29 criativos = saturação/cópia, direitos autorais dos textos.",
    "lote": "2026-12-26",
-   "status": "base",
+   "status": "caindo",
    "snapshots": [
     {
      "dia": 0,
      "data": "2026-12-26",
      "anuncios": 29,
+     "videos": 19
+    },
+    {
+     "dia": 1,
+     "data": "2026-12-27",
+     "anuncios": 26,
      "videos": 19
     }
    ]
@@ -481,7 +487,7 @@
    "nota": 84,
    "anunciosProduto": 21,
    "anunciosAnunciante": "~21",
-   "videos": 19,
+   "videos": 21,
    "maisAntigo": "10/12/2026",
    "precoEntrada": "R$10,00",
    "precoCompleto": "R$23,90",
@@ -495,13 +501,19 @@
    ],
    "riscos": "Família \"na Prática\" repete o molde em várias matérias, saturação próxima.",
    "lote": "2026-12-26",
-   "status": "base",
+   "status": "escalando",
    "snapshots": [
     {
      "dia": 0,
      "data": "2026-12-26",
      "anuncios": 21,
      "videos": 19
+    },
+    {
+     "dia": 1,
+     "data": "2026-12-27",
+     "anuncios": 21,
+     "videos": 21
     }
    ]
   },
@@ -526,11 +538,17 @@
    ],
    "riscos": "Concorrente mesmo nome, alegações clínicas, saturação.",
    "lote": "2026-12-26",
-   "status": "base",
+   "status": "estavel",
    "snapshots": [
     {
      "dia": 0,
      "data": "2026-12-26",
+     "anuncios": 22,
+     "videos": 13
+    },
+    {
+     "dia": 1,
+     "data": "2026-12-27",
      "anuncios": 22,
      "videos": 13
     }
@@ -541,9 +559,9 @@
    "nome": "+800 Slides para aulas de Inglês",
    "detalhe": "Jéssica Oliveira/Alencar",
    "nota": 82,
-   "anunciosProduto": 20,
+   "anunciosProduto": 16,
    "anunciosAnunciante": "20",
-   "videos": 20,
+   "videos": 16,
    "maisAntigo": "25/11/2026",
    "precoEntrada": "R$10,00",
    "precoCompleto": "R$26,90",
@@ -557,13 +575,19 @@
    ],
    "riscos": "Promessa +700/+800/+1.000 inconsistente, depoimentos fictícios.",
    "lote": "2026-12-26",
-   "status": "base",
+   "status": "caindo",
    "snapshots": [
     {
      "dia": 0,
      "data": "2026-12-26",
      "anuncios": 20,
      "videos": 20
+    },
+    {
+     "dia": 1,
+     "data": "2026-12-27",
+     "anuncios": 16,
+     "videos": 16
     }
    ]
   },
@@ -572,9 +596,9 @@
    "nome": "10 Minutos Sem Tela",
    "detalhe": "+120 Atividades · Fundação Educa Azul",
    "nota": 81,
-   "anunciosProduto": 11,
+   "anunciosProduto": 9,
    "anunciosAnunciante": "~19",
-   "videos": 11,
+   "videos": 9,
    "maisAntigo": "03/12/2026",
    "precoEntrada": "R$9,90",
    "precoCompleto": "R$29,90",
@@ -588,13 +612,19 @@
    ],
    "riscos": "Claims TDAH/autismo/\"7 dias\", marca \"Fundação\", taxa no checkout.",
    "lote": "2026-12-26",
-   "status": "base",
+   "status": "caindo",
    "snapshots": [
     {
      "dia": 0,
      "data": "2026-12-26",
      "anuncios": 11,
      "videos": 11
+    },
+    {
+     "dia": 1,
+     "data": "2026-12-27",
+     "anuncios": 9,
+     "videos": 9
     }
    ]
   },
@@ -605,7 +635,7 @@
    "nota": 79,
    "anunciosProduto": 11,
    "anunciosAnunciante": "~16",
-   "videos": 6,
+   "videos": 7,
    "maisAntigo": "05/11/2026",
    "precoEntrada": "R$10,00",
    "precoCompleto": "R$27,00",
@@ -619,13 +649,19 @@
    ],
    "riscos": "Revisão/atualização jurídica, concorrência de preparatórios.",
    "lote": "2026-12-26",
-   "status": "base",
+   "status": "estavel",
    "snapshots": [
     {
      "dia": 0,
      "data": "2026-12-26",
      "anuncios": 11,
      "videos": 6
+    },
+    {
+     "dia": 1,
+     "data": "2026-12-27",
+     "anuncios": 11,
+     "videos": 7
     }
    ]
   },
@@ -634,9 +670,9 @@
    "nome": "Biblioteca Técnica de Caminhões",
    "detalhe": "Manuais/diagramas elétricos",
    "nota": 78,
-   "anunciosProduto": 18,
+   "anunciosProduto": 21,
    "anunciosAnunciante": "18",
-   "videos": 18,
+   "videos": 21,
    "maisAntigo": "06/12/2026",
    "precoEntrada": "R$10,00",
    "precoCompleto": "R$27,00",
@@ -650,13 +686,19 @@
    ],
    "riscos": "Direitos autorais de manuais de montadoras, claim \"12.000+ arquivos\".",
    "lote": "2026-12-26",
-   "status": "base",
+   "status": "escalando",
    "snapshots": [
     {
      "dia": 0,
      "data": "2026-12-26",
      "anuncios": 18,
      "videos": 18
+    },
+    {
+     "dia": 1,
+     "data": "2026-12-27",
+     "anuncios": 21,
+     "videos": 21
     }
    ]
   },
@@ -681,11 +723,17 @@
    ],
    "riscos": "Histórico curto, concentração em 24/12, revisão doutrinária.",
    "lote": "2026-12-26",
-   "status": "base",
+   "status": "estavel",
    "snapshots": [
     {
      "dia": 0,
      "data": "2026-12-26",
+     "anuncios": 13,
+     "videos": 13
+    },
+    {
+     "dia": 1,
+     "data": "2026-12-27",
      "anuncios": 13,
      "videos": 13
     }
@@ -696,9 +744,9 @@
    "nome": "+300 Planos de Aula de Hidroginástica",
    "detalhe": "Jane Dantas",
    "nota": 77,
-   "anunciosProduto": 13,
+   "anunciosProduto": 20,
    "anunciosAnunciante": "13",
-   "videos": 12,
+   "videos": 20,
    "maisAntigo": "13/12/2026",
    "precoEntrada": "R$9,99",
    "precoCompleto": "R$27,00",
@@ -712,13 +760,19 @@
    ],
    "riscos": "Muito nova, impressões baixas, copy repetida.",
    "lote": "2026-12-26",
-   "status": "base",
+   "status": "escalando",
    "snapshots": [
     {
      "dia": 0,
      "data": "2026-12-26",
      "anuncios": 13,
      "videos": 12
+    },
+    {
+     "dia": 1,
+     "data": "2026-12-27",
+     "anuncios": 20,
+     "videos": 20
     }
    ]
   },
@@ -727,9 +781,9 @@
    "nome": "Retrato em Crochê",
    "detalhe": "Ateliê Mãos de Fada",
    "nota": 76,
-   "anunciosProduto": 14,
+   "anunciosProduto": 11,
    "anunciosAnunciante": "14",
-   "videos": 6,
+   "videos": 5,
    "maisAntigo": "20/11/2026",
    "precoEntrada": "R$10,90",
    "precoCompleto": "R$29,90",
@@ -743,20 +797,26 @@
    ],
    "riscos": "Exige gerador foto→gráfico, qualidade da conversão, direitos sobre fotos.",
    "lote": "2026-12-26",
-   "status": "base",
+   "status": "caindo",
    "snapshots": [
     {
      "dia": 0,
      "data": "2026-12-26",
      "anuncios": 14,
      "videos": 6
+    },
+    {
+     "dia": 1,
+     "data": "2026-12-27",
+     "anuncios": 11,
+     "videos": 5
     }
    ]
   }
  ],
  "periodo": "25 a 30/12/2026",
  "proximaConferencia": "28/12/2026 por volta das 11h20",
- "resumoDoDia": "Dia 2 (27/12/2026): único anúncio novo do lote foi do Minibooks Patamundo, iniciado hoje (9→10, 10/10 em vídeo). Kit Berçário caiu 18→17 (saiu 1 de 09/12). Manual Mecânico continua zerado (confirmado em 2 rotas; página e checkout no ar). Geladinhos finalmente lido por completo pelo filtro picolés: 8, igual ao Dia 0, completo mantém R$27,90. Estáveis e idênticos ao Dia 1: Engenhocas 19, Moldes 27, Apostila Contagem 14, Fichas Odonto 19, Portal 30 representados (paginação travada, ~4-5 sem ler) e Luminárias 8. Nenhum anúncio iniciado em 26/12 em nenhuma das 10. Todas as páginas no ar, preços iguais e checkouts abrindo. Lote minerado em 26/12/2026 incluído no radar: 10 ofertas novas validadas para acompanhar.",
+ "resumoDoDia": "Dia 2 (27/12/2026): único anúncio novo do lote foi do Minibooks Patamundo, iniciado hoje (9→10, 10/10 em vídeo). Kit Berçário caiu 18→17 (saiu 1 de 09/12). Manual Mecânico continua zerado (confirmado em 2 rotas; página e checkout no ar). Geladinhos finalmente lido por completo pelo filtro picolés: 8, igual ao Dia 0, completo mantém R$27,90. Estáveis e idênticos ao Dia 1: Engenhocas 19, Moldes 27, Apostila Contagem 14, Fichas Odonto 19, Portal 30 representados (paginação travada, ~4-5 sem ler) e Luminárias 8. Nenhum anúncio iniciado em 26/12 em nenhuma das 10. Todas as páginas no ar, preços iguais e checkouts abrindo. Lote minerado em 26/12/2026 incluído no radar: 10 ofertas novas validadas para acompanhar. Conferência do lote de 26/12 em 27/12: Caminhões 18→21 e Química 21→21 com anúncios novos hoje; Hidroginástica 13→20 por anúncios de 26/12; estáveis Caixa da Psicopedagoga 22, Código Penal 11 e Estudos Bíblicos 13; caindo Mostra Literária 29→26, Slides de Inglês 20→16, Sem Tela 11→9 (checkout Kirvano bloqueado neste navegador) e Retrato em Crochê 14→11. Páginas no ar, preços iguais.",
  "schema": 1,
  "titulo": "Radar das 10 Ofertas",
  "totalDias": 5,
