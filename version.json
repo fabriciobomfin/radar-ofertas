@@ -1,13 +1,12 @@
 {
-  "versionCode": 7,
-  "versionName": "3.3",
+  "versionCode": 8,
+  "versionName": "3.4",
   "apkUrl": "https://raw.githubusercontent.com/fabriciobomfin/radar-ofertas/main/radar-ofertas.apk.b64",
-  "sha256": "515e4a894360779363843114cf8fe7e64bb78435b7b51e68f948457b127e3b28",
+  "sha256": "4a31d927ff1f0d92e95f20d5f5286c31787c2f0124d50c080f415fd28d2e9cd4",
   "sizeBytes": 83858,
   "notes": [
-    "30 melhorias: visual mais limpo e hierarquia mais forte",
-    "Comparar duas ofertas, marca pessoal e filtro por nota mínima",
-    "Ordenar por preço, melhor oferta no topo e relatório completo",
-    "Toque longo favorita, posição da lista preservada e mais ajustes"
+    "Lotes da mineração diária no app, agrupados por data",
+    "As 10 ofertas mineradas em 26/12 entraram no radar",
+    "Lista mostra todas as ofertas, sem limite de 10"
   ]
 }

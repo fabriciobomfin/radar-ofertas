@@ -170,6 +170,10 @@ e avisa; nunca inventa sincronização.
 - 3.2 (código 6) — verificação a cada abertura + diálogo de atualização na
   tela uma vez por versão; refinos de encaixe com fonte grande; animações
   (transição de tela, detalhes, anel da nota, progresso, estrela, ripple).
+- 3.4 (código 8) — lotes da mineração diária entram no app: cada oferta
+  carrega o campo `lote` (data da mineração) e a lista agrupa por lote,
+  mais recente primeiro, sem limite de 10 ofertas. Lote de 26/12/2026
+  (10 validadas) incluído junto ao lote original de 25/12 em monitoramento.
 - 3.3 (código 7) — 30 melhorias: 10 visuais, 10 de ferramentas (comparar
   duas ofertas, marca pessoal, filtro por nota mínima, ordenar por preço,
   melhor oferta no topo, relatório completo, copiar links, busca ampla,
@@ -187,3 +191,10 @@ canal (`radar.json`, `version.json`, `radar-ofertas.apk.b64`, `README.md`)
 `notas-*.txt`, `docs/PROJETO.md`). Assim outra IA, ou o próprio assistente
 sem memória do projeto, consegue retomar daqui. A única coisa que nunca vai
 para o GitHub é a chave de assinatura e a senha dela.
+
+## Lotes da mineração diária
+
+Cada lote diário de ofertas validadas entra no `radar.json` com `lote` =
+ data da mineração, snapshot inicial do dia e status `base`, sem apagar os
+lotes anteriores nem os dados de monitoramento. O app lista todas as
+ofertas agrupadas por lote (mais recente primeiro).

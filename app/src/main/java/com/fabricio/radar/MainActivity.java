@@ -936,6 +936,9 @@ public class MainActivity extends Activity {
         }
         String sort = prefs().getString(P_SORT, "nota");
         Collections.sort(list, (a, b) -> {
+            int loteCmp = b.optString("lote", "2026-12-25")
+                    .compareTo(a.optString("lote", "2026-12-25"));
+            if (loteCmp != 0) return loteCmp;
             if ("anuncios".equals(sort)) {
                 return Integer.compare(b.optInt("anunciosProduto", 0),
                         a.optInt("anunciosProduto", 0));
@@ -978,6 +981,7 @@ public class MainActivity extends Activity {
         String q = query.trim().toLowerCase(Locale.forLanguageTag("pt-BR"));
         List<JSONObject> list = sortedOffers();
         int shown = 0;
+        String lastLote = null;
         for (int i = 0; i < list.size(); i++) {
             JSONObject o = list.get(i);
             String id = offerId(o);
@@ -995,7 +999,18 @@ public class MainActivity extends Activity {
                         .toLowerCase(Locale.forLanguageTag("pt-BR"));
                 if (!hay.contains(q)) continue;
             }
-            cardsBox.addView(card(i + 1, o, favs.contains(id)));
+            String lote = o.optString("lote", "2026-12-25");
+            if (!lote.equals(lastLote)) {
+                lastLote = lote;
+                String[] parts = lote.split("-");
+                String label = parts.length == 3
+                        ? "LOTE DE " + parts[2] + "/" + parts[1] + "/" + parts[0]
+                        : "LOTE " + lote;
+                TextView header = text(label, 12, cAccent, true);
+                header.setPadding(dp(2), dp(18), 0, dp(2));
+                cardsBox.addView(header);
+            }
+            cardsBox.addView(card(shown + 1, o, favs.contains(id)));
             shown++;
         }
         LinearLayout countRow = row();

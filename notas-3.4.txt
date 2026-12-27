@@ -1,0 +1,3 @@
+Lotes da mineração diária no app, agrupados por data
+As 10 ofertas mineradas em 26/12 entraram no radar
+Lista mostra todas as ofertas, sem limite de 10
