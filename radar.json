@@ -812,6 +812,37 @@
      "videos": 5
     }
    ]
+  },
+  {
+   "id": "primeira-semana-pronta",
+   "nome": "Primeira Semana Pronta — Educação Infantil",
+   "detalhe": "Prof. Luciana Martins",
+   "nota": 82,
+   "anunciosProduto": 21,
+   "anunciosAnunciante": "21",
+   "videos": 18,
+   "maisAntigo": "16/12/2026",
+   "precoEntrada": "R$9,90",
+   "precoCompleto": "R$24,90",
+   "checkout": "Cakto",
+   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1459149577283982&search_type=page",
+   "pagina": "https://primeirasemanapronta.online/",
+   "modelagens": [
+    "Primeira Semana Berçário/Creche (0–3 anos)",
+    "Primeira Semana Ensino Fundamental I",
+    "Volta às Aulas 2º semestre / adaptação de alunos novos"
+   ],
+   "riscos": "Sazonalidade forte (pico jan/fev), concorrência de kits de volta às aulas, direitos de ilustrações.",
+   "lote": "2026-12-27",
+   "status": "nova",
+   "snapshots": [
+    {
+     "dia": 0,
+     "data": "2026-12-27",
+     "anuncios": 21,
+     "videos": 18
+    }
+   ]
   }
  ],
  "periodo": "25 a 30/12/2026",
