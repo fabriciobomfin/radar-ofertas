@@ -1,6 +1,6 @@
 {
- "atualizadoEm": "2026-12-27",
- "diaAtual": 2,
+ "atualizadoEm": "2026-12-28",
+ "diaAtual": 3,
  "diario": [
   {
    "data": "2026-12-25",
@@ -16,17 +16,22 @@
    "data": "2026-12-27",
    "dia": 2,
    "resumo": "Dia 2 (27/12/2026): único anúncio novo do lote foi do Minibooks Patamundo, iniciado hoje (9→10, 10/10 em vídeo). Kit Berçário caiu 18→17 (saiu 1 de 09/12). Manual Mecânico continua zerado (confirmado em 2 rotas; página e checkout no ar). Geladinhos finalmente lido por completo pelo filtro picolés: 8, igual ao Dia 0, completo mantém R$27,90. Estáveis e idênticos ao Dia 1: Engenhocas 19, Moldes 27, Apostila Contagem 14, Fichas Odonto 19, Portal 30 representados (paginação travada, ~4-5 sem ler) e Luminárias 8. Nenhum anúncio iniciado em 26/12 em nenhuma das 10. Todas as páginas no ar, preços iguais e checkouts abrindo. Conferência do lote de 26/12 em 27/12: Caminhões 18→21 e Química 21→21 com anúncios novos hoje; Hidroginástica 13→20 por anúncios de 26/12; estáveis Caixa da Psicopedagoga 22, Código Penal 11 e Estudos Bíblicos 13; caindo Mostra Literária 29→26, Slides de Inglês 20→16, Sem Tela 11→9 (checkout Kirvano bloqueado neste navegador) e Retrato em Crochê 14→11. Páginas no ar, preços iguais."
+  },
+  {
+   "data": "2026-12-28",
+   "dia": 3,
+   "resumo": "Dia 3 (28/12/2026): Geladinhos escalou forte 8→18 (1 novo de 27/12 + 10 novos de 28/12, 18/18 em vídeo) e Moldes de Santo 27→30 (3 novos de hoje; anunciante ~110→~180 em outros produtos). Manual Mecânico voltou a anunciar após 2 dias zerado: ~23 anúncios em 20 cards, criativos antigos reativados e 4 cards de 26/12. Caíram Apostila Contagem 14→3 (sumiram os de imagem de 13/12) e Engenhocas 19→13 (apesar de 1 novo de 27/12). Estáveis: Kit Berçário 17, Fichas Odonto 19, Minibooks 10 cards (~12 representados), Portal da Pedagogia 30 representados e Luminárias 8. Todas as páginas no ar, preços iguais e checkouts abrindo; paginação travou só em Kit Berçário e Moldes, com rotas alternativas."
   }
  ],
  "ofertas": [
   {
-   "anunciosAnunciante": "~19",
-   "anunciosProduto": 19,
+   "anunciosAnunciante": "~13",
+   "anunciosProduto": 13,
    "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=166038876597325",
    "checkout": "GGCheckout",
    "detalhe": "200 projetos de engenharia infantil",
    "id": "engenhocas",
-   "maisAntigo": "12/11/2026",
+   "maisAntigo": "16/11/2026",
    "modelagens": [
     "Experimentos de ciência na cozinha",
     "Brinquedos de papelão para férias/chuva",
@@ -56,14 +61,20 @@
      "data": "2026-12-27",
      "dia": 2,
      "videos": 19
+    },
+    {
+     "dia": 3,
+     "data": "2026-12-28",
+     "anuncios": 13,
+     "videos": 13
     }
    ],
-   "status": "estavel",
-   "videos": 19,
+   "status": "caindo",
+   "videos": 13,
    "lote": "2026-12-25"
   },
   {
-   "anunciosAnunciante": "~35 (frase, c/ terceiros)",
+   "anunciosAnunciante": "~31 (busca, c/ terceiros)",
    "anunciosProduto": 17,
    "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&q=Tia%20Lili%20Educa%C3%A7%C3%A3o%20Infantil&search_type=keyword_unordered",
    "checkout": "Cakto",
@@ -99,15 +110,21 @@
      "data": "2026-12-27",
      "dia": 2,
      "videos": 8
+    },
+    {
+     "dia": 3,
+     "data": "2026-12-28",
+     "anuncios": 17,
+     "videos": 8
     }
    ],
-   "status": "caindo",
+   "status": "estavel",
    "videos": 8,
    "lote": "2026-12-25"
   },
   {
-   "anunciosAnunciante": "~110",
-   "anunciosProduto": 27,
+   "anunciosAnunciante": "~180",
+   "anunciosProduto": 30,
    "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1461870187014633",
    "checkout": "Wiapy",
    "detalhe": "Cíntia Ribeiro / Universo Místico",
@@ -142,20 +159,26 @@
      "data": "2026-12-27",
      "dia": 2,
      "videos": 16
+    },
+    {
+     "dia": 3,
+     "data": "2026-12-28",
+     "anuncios": 30,
+     "videos": 17
     }
    ],
-   "status": "estavel",
-   "videos": 16,
+   "status": "escalando",
+   "videos": 17,
    "lote": "2026-12-25"
   },
   {
-   "anunciosAnunciante": "0",
-   "anunciosProduto": 0,
+   "anunciosAnunciante": "~23",
+   "anunciosProduto": 23,
    "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&search_type=page&view_all_page_id=1352210507966083",
    "checkout": "Wiapy",
    "detalhe": "Acervodemanuais.tec",
    "id": "manual-mecanico",
-   "maisAntigo": "zerou em 26/12/2026",
+   "maisAntigo": "27/10/2026",
    "modelagens": [
     "Manual visual BSI/BSM/UCH",
     "Guias de injeção/scanner",
@@ -185,15 +208,21 @@
      "data": "2026-12-27",
      "dia": 2,
      "videos": 0
+    },
+    {
+     "dia": 3,
+     "data": "2026-12-28",
+     "anuncios": 23,
+     "videos": 14
     }
    ],
-   "status": "zerou",
-   "videos": 0,
+   "status": "escalando",
+   "videos": 14,
    "lote": "2026-12-25"
   },
   {
-   "anunciosAnunciante": "14",
-   "anunciosProduto": 14,
+   "anunciosAnunciante": "~31",
+   "anunciosProduto": 3,
    "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Prefeitura%20de%20Contagem%22&search_type=keyword_exact_phrase&media_type=all",
    "checkout": "Wiapy",
    "detalhe": "Prefeitura de Contagem 2026 — Elite Concurso",
@@ -228,15 +257,21 @@
      "data": "2026-12-27",
      "dia": 2,
      "videos": 3
+    },
+    {
+     "dia": 3,
+     "data": "2026-12-28",
+     "anuncios": 3,
+     "videos": 3
     }
    ],
-   "status": "estavel",
+   "status": "caindo",
    "videos": 3,
    "lote": "2026-12-25"
   },
   {
-   "anunciosAnunciante": "~270",
-   "anunciosProduto": 8,
+   "anunciosAnunciante": "~280",
+   "anunciosProduto": 18,
    "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=235850109592181",
    "checkout": "Wiapy",
    "detalhe": "Chef Joyce Ferreira",
@@ -265,10 +300,16 @@
      "data": "2026-12-27",
      "dia": 2,
      "videos": 8
+    },
+    {
+     "dia": 3,
+     "data": "2026-12-28",
+     "anuncios": 18,
+     "videos": 18
     }
    ],
-   "status": "estavel",
-   "videos": 8,
+   "status": "escalando",
+   "videos": 18,
    "lote": "2026-12-25"
   },
   {
@@ -308,6 +349,12 @@
      "data": "2026-12-27",
      "dia": 2,
      "videos": 19
+    },
+    {
+     "dia": 3,
+     "data": "2026-12-28",
+     "anuncios": 19,
+     "videos": 19
     }
    ],
    "status": "estavel",
@@ -315,7 +362,7 @@
    "lote": "2026-12-25"
   },
   {
-   "anunciosAnunciante": "~10",
+   "anunciosAnunciante": "~12 representados",
    "anunciosProduto": 10,
    "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Patamundo%22&search_type=keyword_exact_phrase&media_type=all",
    "checkout": "Kiwify",
@@ -351,9 +398,15 @@
      "data": "2026-12-27",
      "dia": 2,
      "videos": 10
+    },
+    {
+     "dia": 3,
+     "data": "2026-12-28",
+     "anuncios": 10,
+     "videos": 10
     }
    ],
-   "status": "escalando",
+   "status": "estavel",
    "videos": 10,
    "lote": "2026-12-25"
   },
@@ -393,6 +446,12 @@
      "anuncios": 30,
      "data": "2026-12-27",
      "dia": 2,
+     "videos": 9
+    },
+    {
+     "dia": 3,
+     "data": "2026-12-28",
+     "anuncios": 30,
      "videos": 9
     }
    ],
@@ -436,6 +495,12 @@
      "anuncios": 8,
      "data": "2026-12-27",
      "dia": 2,
+     "videos": 5
+    },
+    {
+     "dia": 3,
+     "data": "2026-12-28",
+     "anuncios": 8,
      "videos": 5
     }
    ],
@@ -846,8 +911,8 @@
   }
  ],
  "periodo": "25 a 30/12/2026",
- "proximaConferencia": "28/12/2026 por volta das 11h20",
- "resumoDoDia": "Dia 2 (27/12/2026): único anúncio novo do lote foi do Minibooks Patamundo, iniciado hoje (9→10, 10/10 em vídeo). Kit Berçário caiu 18→17 (saiu 1 de 09/12). Manual Mecânico continua zerado (confirmado em 2 rotas; página e checkout no ar). Geladinhos finalmente lido por completo pelo filtro picolés: 8, igual ao Dia 0, completo mantém R$27,90. Estáveis e idênticos ao Dia 1: Engenhocas 19, Moldes 27, Apostila Contagem 14, Fichas Odonto 19, Portal 30 representados (paginação travada, ~4-5 sem ler) e Luminárias 8. Nenhum anúncio iniciado em 26/12 em nenhuma das 10. Todas as páginas no ar, preços iguais e checkouts abrindo. Lote minerado em 26/12/2026 incluído no radar: 10 ofertas novas validadas para acompanhar. Conferência do lote de 26/12 em 27/12: Caminhões 18→21 e Química 21→21 com anúncios novos hoje; Hidroginástica 13→20 por anúncios de 26/12; estáveis Caixa da Psicopedagoga 22, Código Penal 11 e Estudos Bíblicos 13; caindo Mostra Literária 29→26, Slides de Inglês 20→16, Sem Tela 11→9 (checkout Kirvano bloqueado neste navegador) e Retrato em Crochê 14→11. Páginas no ar, preços iguais.",
+ "proximaConferencia": "29/12/2026 por volta das 11h20",
+ "resumoDoDia": "Dia 3 (28/12/2026): Geladinhos escalou forte 8→18 (1 novo de 27/12 + 10 novos de 28/12, 18/18 em vídeo) e Moldes de Santo 27→30 (3 novos de hoje; anunciante ~110→~180 em outros produtos). Manual Mecânico voltou a anunciar após 2 dias zerado: ~23 anúncios em 20 cards, criativos antigos reativados e 4 cards de 26/12. Caíram Apostila Contagem 14→3 (sumiram os de imagem de 13/12) e Engenhocas 19→13 (apesar de 1 novo de 27/12). Estáveis: Kit Berçário 17, Fichas Odonto 19, Minibooks 10 cards (~12 representados), Portal da Pedagogia 30 representados e Luminárias 8. Todas as páginas no ar, preços iguais e checkouts abrindo; paginação travou só em Kit Berçário e Moldes, com rotas alternativas.",
  "schema": 1,
  "titulo": "Radar das 10 Ofertas",
  "totalDias": 5,
