@@ -908,6 +908,130 @@
      "videos": 18
     }
    ]
+  },
+  {
+   "id": "matematica-4-operacoes",
+   "nome": "Matemática 4 Operações (1º ao 5º ano)",
+   "detalhe": "Lição Kids",
+   "nota": 85,
+   "anunciosProduto": 9,
+   "anunciosAnunciante": "~28 (vários produtos)",
+   "videos": 9,
+   "maisAntigo": "17/11/2026",
+   "precoEntrada": "R$10,00",
+   "precoCompleto": "R$27,00",
+   "checkout": "Alfacademi",
+   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&q=%22Li%C3%A7%C3%A3o%20Kids%22&search_type=keyword_exact_phrase",
+   "pagina": "https://matematica.licaokids.com.br/",
+   "modelagens": [
+    "Frações e decimais 4º–5º ano com gabarito",
+    "Problemas de matemática do cotidiano 1º–5º ano",
+    "Tabuada + contas armadas em níveis"
+   ],
+   "riscos": "Nicho saturado de apostilas infantis; anunciante com catálogo amplo pode rotacionar criativos.",
+   "lote": "2026-12-28",
+   "status": "nova",
+   "snapshots": [
+    {
+     "dia": 0,
+     "data": "2026-12-28",
+     "anuncios": 9,
+     "videos": 9
+    }
+   ]
+  },
+  {
+   "id": "mini-calendarios-2027",
+   "nome": "+300 Mini Calendários Personalizados 2027",
+   "detalhe": "Mega Arte Papelaria",
+   "nota": 77,
+   "anunciosProduto": 10,
+   "anunciosAnunciante": "10",
+   "videos": 10,
+   "maisAntigo": "17/12/2026",
+   "precoEntrada": "R$10,00",
+   "precoCompleto": "R$22,90",
+   "checkout": "GGCheckout",
+   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22vers%C3%ADculos%20para%20imprimir%22&search_type=keyword_exact_phrase&media_type=all",
+   "pagina": "https://caminhovivamelhor.com.br/minicalendarios/",
+   "modelagens": [
+    "Mini calendários 2027 por profissão para brindes",
+    "Versão cristã com versículo e oração mensal",
+    "Kit revenda janeiro: mini calendário + bloquinho + embalagem"
+   ],
+   "riscos": "Sazonalidade extrema dez–jan (produto datado 2027); escala de anúncios de 2 dias; saturação em papelaria.",
+   "lote": "2026-12-28",
+   "status": "nova",
+   "snapshots": [
+    {
+     "dia": 0,
+     "data": "2026-12-28",
+     "anuncios": 10,
+     "videos": 10
+    }
+   ]
+  },
+  {
+   "id": "gramatica-com-filmes",
+   "nome": "Kit Gramática com Filmes (6º ao 9º ano)",
+   "detalhe": "Nexo do Saber / Atividades Diversas",
+   "nota": 77,
+   "anunciosProduto": 10,
+   "anunciosAnunciante": "10",
+   "videos": 7,
+   "maisAntigo": "25/12/2026",
+   "precoEntrada": "R$10,00",
+   "precoCompleto": "R$24,90",
+   "checkout": "Próprio (total exibiu R$0,00)",
+   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&q=%22Gram%C3%A1tica%20com%20Filmes%22&search_type=keyword_exact_phrase",
+   "pagina": "https://gramaticaemfilmes.atividadesdiversas.online/",
+   "modelagens": [
+    "Interpretação de texto com filmes 6º–9º ano",
+    "Gramática com séries/desenhos 4º–5º ano",
+    "Literatura brasileira com filmes + questões estilo prova"
+   ],
+   "riscos": "Oferta de 3 dias (pode ser teste); checkout exibiu total R$0,00; direitos de imagem de filmes.",
+   "lote": "2026-12-28",
+   "status": "nova",
+   "snapshots": [
+    {
+     "dia": 0,
+     "data": "2026-12-28",
+     "anuncios": 10,
+     "videos": 7
+    }
+   ]
+  },
+  {
+   "id": "arte-sem-improviso",
+   "nome": "Arte Sem Improviso — Aulas de Arte Prontas",
+   "detalhe": "Adalgisa mendes · Fundamental 1",
+   "nota": 72,
+   "anunciosProduto": 8,
+   "anunciosAnunciante": "8",
+   "videos": 6,
+   "maisAntigo": "23/12/2026",
+   "precoEntrada": "R$10,99",
+   "precoCompleto": "R$29,99",
+   "checkout": "Cakto",
+   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22aulas%20de%20arte%20prontas%22&search_type=keyword_exact_phrase&media_type=all",
+   "pagina": "https://arte-sem-improviso-nova.netlify.app/",
+   "modelagens": [
+    "Arte Sem Improviso Fundamental 2/médio",
+    "Música/teatro/dança prontos BNCC",
+    "Educação física sem improviso anos iniciais"
+   ],
+   "riscos": "Oferta de 5 dias pode ser teste; página Netlify; concorrência de slides prontos.",
+   "lote": "2026-12-28",
+   "status": "nova",
+   "snapshots": [
+    {
+     "dia": 0,
+     "data": "2026-12-28",
+     "anuncios": 8,
+     "videos": 6
+    }
+   ]
   }
  ],
  "periodo": "25 a 30/12/2026",
