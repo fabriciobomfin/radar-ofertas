@@ -1,1109 +1,1202 @@
 {
- "atualizadoEm": "2026-12-29",
- "diaAtual": 4,
- "diario": [
-  {
-   "data": "2026-12-25",
-   "dia": 0,
-   "resumo": "Base do lote: 10 ofertas validadas GUI revisadas card por card. Continuidade de 5 dias começa em 26/12/2026."
-  },
-  {
-   "data": "2026-12-26",
-   "dia": 1,
-   "resumo": "Dia 1 (26/12/2026): Manual Mecânico zerou (19→0; página e checkout seguem no ar). Nenhum anúncio novo de 26/12 em nenhuma das 10. Engenhocas 17→19 e Apostila Contagem 9→14 só por cards antigos não captados na base, sem data nova. Moldes 28→27, Portal 31→30 e Minibooks 10→9 (saiu o de 27/11). Kit Berçário 18, Fichas Odonto 19 e Luminárias 8 idênticos ao Dia 0. Geladinhos: total não lido hoje (paginação travada, só 2 examinados; número exibido é o último lido) e completo caiu de R$29,90 para R$27,90. Todas as páginas no ar e checkouts abrindo."
-  },
-  {
-   "data": "2026-12-27",
-   "dia": 2,
-   "resumo": "Dia 2 (27/12/2026): único anúncio novo do lote foi do Minibooks Patamundo, iniciado hoje (9→10, 10/10 em vídeo). Kit Berçário caiu 18→17 (saiu 1 de 09/12). Manual Mecânico continua zerado (confirmado em 2 rotas; página e checkout no ar). Geladinhos finalmente lido por completo pelo filtro picolés: 8, igual ao Dia 0, completo mantém R$27,90. Estáveis e idênticos ao Dia 1: Engenhocas 19, Moldes 27, Apostila Contagem 14, Fichas Odonto 19, Portal 30 representados (paginação travada, ~4-5 sem ler) e Luminárias 8. Nenhum anúncio iniciado em 26/12 em nenhuma das 10. Todas as páginas no ar, preços iguais e checkouts abrindo. Conferência do lote de 26/12 em 27/12: Caminhões 18→21 e Química 21→21 com anúncios novos hoje; Hidroginástica 13→20 por anúncios de 26/12; estáveis Caixa da Psicopedagoga 22, Código Penal 11 e Estudos Bíblicos 13; caindo Mostra Literária 29→26, Slides de Inglês 20→16, Sem Tela 11→9 (checkout Kirvano bloqueado neste navegador) e Retrato em Crochê 14→11. Páginas no ar, preços iguais."
-  },
-  {
-   "data": "2026-12-28",
-   "dia": 3,
-   "resumo": "Dia 3 (28/12/2026): Geladinhos escalou forte 8→18 (1 novo de 27/12 + 10 novos de 28/12, 18/18 em vídeo) e Moldes de Santo 27→30 (3 novos de hoje; anunciante ~110→~180 em outros produtos). Manual Mecânico voltou a anunciar após 2 dias zerado: ~23 anúncios em 20 cards, criativos antigos reativados e 4 cards de 26/12. Caíram Apostila Contagem 14→3 (sumiram os de imagem de 13/12) e Engenhocas 19→13 (apesar de 1 novo de 27/12). Estáveis: Kit Berçário 17, Fichas Odonto 19, Minibooks 10 cards (~12 representados), Portal da Pedagogia 30 representados e Luminárias 8. Todas as páginas no ar, preços iguais e checkouts abrindo; paginação travou só em Kit Berçário e Moldes, com rotas alternativas."
-  },
-  {
-   "data": "2026-12-29",
-   "dia": 4,
-   "resumo": "Dia 4 (29/12/2026): nenhuma zerou e só o Portal da Pedagogia teve anúncio iniciado hoje (manteve 30 representados, 1 novo de 29/12). Estáveis: Engenhocas 13, Kit Berçário 17, Moldes de Santo 30, Apostila Contagem 3 e Geladinhos 18 (anunciante geral ~280→~400 em outros produtos). Manual Mecânico ganhou 4 cards de 28/12, mas caiu para 22 representados por saída de antigos. Caíram Fichas Odonto 19→13, Minibooks 10 cards→7 (com 1 novo de 28/12) e Luminárias 8→5. Todas as páginas no ar e checkouts abrindo; preços iguais, exceto o avulso do Minibooks não exibido hoje. Paginação travou em Kit Berçário, Moldes, Apostila, Geladinhos (filtro) e Portal. Veredito final amanhã, 30/12."
-  }
- ],
- "ofertas": [
-  {
-   "anunciosAnunciante": "~13",
-   "anunciosProduto": 13,
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=166038876597325",
-   "checkout": "GGCheckout",
-   "detalhe": "200 projetos de engenharia infantil",
-   "id": "engenhocas",
-   "maisAntigo": "16/11/2026",
-   "modelagens": [
-    "Experimentos de ciência na cozinha",
-    "Brinquedos de papelão para férias/chuva",
-    "Desafios STEM pai-filho"
-   ],
-   "nome": "Mundo das Engenhocas",
-   "nota": 88,
-   "pagina": "https://engenhocas-de-mil-ideias.lovable.app/",
-   "precoCompleto": "R$26,90",
-   "precoEntrada": "R$9,90",
-   "riscos": "Volume prometido no completo, segurança infantil, sazonalidade de férias.",
-   "snapshots": [
+  "atualizadoEm": "2026-12-29",
+  "diaAtual": 4,
+  "diario": [
     {
-     "anuncios": 17,
-     "data": "2026-12-25",
-     "dia": 0,
-     "videos": 17
+      "data": "2026-12-25",
+      "dia": 0,
+      "resumo": "Base do lote: 10 ofertas validadas GUI revisadas card por card. Continuidade de 5 dias começa em 26/12/2026."
     },
     {
-     "anuncios": 19,
-     "data": "2026-12-26",
-     "dia": 1,
-     "videos": 19
+      "data": "2026-12-26",
+      "dia": 1,
+      "resumo": "Dia 1 (26/12/2026): Manual Mecânico zerou (19→0; página e checkout seguem no ar). Nenhum anúncio novo de 26/12 em nenhuma das 10. Engenhocas 17→19 e Apostila Contagem 9→14 só por cards antigos não captados na base, sem data nova. Moldes 28→27, Portal 31→30 e Minibooks 10→9 (saiu o de 27/11). Kit Berçário 18, Fichas Odonto 19 e Luminárias 8 idênticos ao Dia 0. Geladinhos: total não lido hoje (paginação travada, só 2 examinados; número exibido é o último lido) e completo caiu de R$29,90 para R$27,90. Todas as páginas no ar e checkouts abrindo."
     },
     {
-     "anuncios": 19,
-     "data": "2026-12-27",
-     "dia": 2,
-     "videos": 19
+      "data": "2026-12-27",
+      "dia": 2,
+      "resumo": "Dia 2 (27/12/2026): único anúncio novo do lote foi do Minibooks Patamundo, iniciado hoje (9→10, 10/10 em vídeo). Kit Berçário caiu 18→17 (saiu 1 de 09/12). Manual Mecânico continua zerado (confirmado em 2 rotas; página e checkout no ar). Geladinhos finalmente lido por completo pelo filtro picolés: 8, igual ao Dia 0, completo mantém R$27,90. Estáveis e idênticos ao Dia 1: Engenhocas 19, Moldes 27, Apostila Contagem 14, Fichas Odonto 19, Portal 30 representados (paginação travada, ~4-5 sem ler) e Luminárias 8. Nenhum anúncio iniciado em 26/12 em nenhuma das 10. Todas as páginas no ar, preços iguais e checkouts abrindo. Conferência do lote de 26/12 em 27/12: Caminhões 18→21 e Química 21→21 com anúncios novos hoje; Hidroginástica 13→20 por anúncios de 26/12; estáveis Caixa da Psicopedagoga 22, Código Penal 11 e Estudos Bíblicos 13; caindo Mostra Literária 29→26, Slides de Inglês 20→16, Sem Tela 11→9 (checkout Kirvano bloqueado neste navegador) e Retrato em Crochê 14→11. Páginas no ar, preços iguais."
     },
     {
-     "dia": 3,
-     "data": "2026-12-28",
-     "anuncios": 13,
-     "videos": 13
+      "data": "2026-12-28",
+      "dia": 3,
+      "resumo": "Dia 3 (28/12/2026): Geladinhos escalou forte 8→18 (1 novo de 27/12 + 10 novos de 28/12, 18/18 em vídeo) e Moldes de Santo 27→30 (3 novos de hoje; anunciante ~110→~180 em outros produtos). Manual Mecânico voltou a anunciar após 2 dias zerado: ~23 anúncios em 20 cards, criativos antigos reativados e 4 cards de 26/12. Caíram Apostila Contagem 14→3 (sumiram os de imagem de 13/12) e Engenhocas 19→13 (apesar de 1 novo de 27/12). Estáveis: Kit Berçário 17, Fichas Odonto 19, Minibooks 10 cards (~12 representados), Portal da Pedagogia 30 representados e Luminárias 8. Todas as páginas no ar, preços iguais e checkouts abrindo; paginação travou só em Kit Berçário e Moldes, com rotas alternativas."
     },
     {
-     "dia": 4,
-     "data": "2026-12-29",
-     "anuncios": 13,
-     "videos": 13
+      "data": "2026-12-29",
+      "dia": 4,
+      "resumo": "Dia 4 (29/12/2026): nenhuma zerou e só o Portal da Pedagogia teve anúncio iniciado hoje (manteve 30 representados, 1 novo de 29/12). Estáveis: Engenhocas 13, Kit Berçário 17, Moldes de Santo 30, Apostila Contagem 3 e Geladinhos 18 (anunciante geral ~280→~400 em outros produtos). Manual Mecânico ganhou 4 cards de 28/12, mas caiu para 22 representados por saída de antigos. Caíram Fichas Odonto 19→13, Minibooks 10 cards→7 (com 1 novo de 28/12) e Luminárias 8→5. Todas as páginas no ar e checkouts abrindo; preços iguais, exceto o avulso do Minibooks não exibido hoje. Paginação travou em Kit Berçário, Moldes, Apostila, Geladinhos (filtro) e Portal. Veredito final amanhã, 30/12."
     }
-   ],
-   "status": "estavel",
-   "videos": 13,
-   "lote": "2026-12-25"
-  },
-  {
-   "anunciosAnunciante": "~30 (busca, c/ terceiros)",
-   "anunciosProduto": 17,
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&q=Tia%20Lili%20Educa%C3%A7%C3%A3o%20Infantil&search_type=keyword_unordered",
-   "checkout": "Cakto",
-   "detalhe": "Tia Lili Educação Infantil",
-   "id": "kit-bercario",
-   "maisAntigo": "09/12/2026",
-   "modelagens": [
-    "Kit Berçário por faixa etária",
-    "Kit Maternal I",
-    "Kit Creche Rotina"
-   ],
-   "nome": "Kit Berçário Pronto",
-   "nota": 87,
-   "pagina": "https://kitbercariobncc.lovable.app/",
-   "precoCompleto": "R$22,90",
-   "precoEntrada": "R$10,00",
-   "riscos": "Alegações BNCC, imagens de bebês, promessa de app maior que PDF.",
-   "snapshots": [
+  ],
+  "ofertas": [
     {
-     "anuncios": 18,
-     "data": "2026-12-25",
-     "dia": 0,
-     "videos": 8
+      "anunciosAnunciante": "~13",
+      "anunciosProduto": 13,
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=166038876597325",
+      "checkout": "GGCheckout",
+      "detalhe": "200 projetos de engenharia infantil",
+      "id": "engenhocas",
+      "maisAntigo": "16/11/2026",
+      "modelagens": [
+        "Experimentos de ciência na cozinha",
+        "Brinquedos de papelão para férias/chuva",
+        "Desafios STEM pai-filho"
+      ],
+      "nome": "Mundo das Engenhocas",
+      "nota": 88,
+      "pagina": "https://engenhocas-de-mil-ideias.lovable.app/",
+      "precoCompleto": "R$26,90",
+      "precoEntrada": "R$9,90",
+      "riscos": "Volume prometido no completo, segurança infantil, sazonalidade de férias.",
+      "snapshots": [
+        {
+          "anuncios": 17,
+          "data": "2026-12-25",
+          "dia": 0,
+          "videos": 17
+        },
+        {
+          "anuncios": 19,
+          "data": "2026-12-26",
+          "dia": 1,
+          "videos": 19
+        },
+        {
+          "anuncios": 19,
+          "data": "2026-12-27",
+          "dia": 2,
+          "videos": 19
+        },
+        {
+          "dia": 3,
+          "data": "2026-12-28",
+          "anuncios": 13,
+          "videos": 13
+        },
+        {
+          "dia": 4,
+          "data": "2026-12-29",
+          "anuncios": 13,
+          "videos": 13
+        }
+      ],
+      "status": "estavel",
+      "videos": 13,
+      "lote": "2026-12-25"
     },
     {
-     "anuncios": 18,
-     "data": "2026-12-26",
-     "dia": 1,
-     "videos": 8
+      "anunciosAnunciante": "~30 (busca, c/ terceiros)",
+      "anunciosProduto": 17,
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&q=Tia%20Lili%20Educa%C3%A7%C3%A3o%20Infantil&search_type=keyword_unordered",
+      "checkout": "Cakto",
+      "detalhe": "Tia Lili Educação Infantil",
+      "id": "kit-bercario",
+      "maisAntigo": "09/12/2026",
+      "modelagens": [
+        "Kit Berçário por faixa etária",
+        "Kit Maternal I",
+        "Kit Creche Rotina"
+      ],
+      "nome": "Kit Berçário Pronto",
+      "nota": 87,
+      "pagina": "https://kitbercariobncc.lovable.app/",
+      "precoCompleto": "R$22,90",
+      "precoEntrada": "R$10,00",
+      "riscos": "Alegações BNCC, imagens de bebês, promessa de app maior que PDF.",
+      "snapshots": [
+        {
+          "anuncios": 18,
+          "data": "2026-12-25",
+          "dia": 0,
+          "videos": 8
+        },
+        {
+          "anuncios": 18,
+          "data": "2026-12-26",
+          "dia": 1,
+          "videos": 8
+        },
+        {
+          "anuncios": 17,
+          "data": "2026-12-27",
+          "dia": 2,
+          "videos": 8
+        },
+        {
+          "dia": 3,
+          "data": "2026-12-28",
+          "anuncios": 17,
+          "videos": 8
+        },
+        {
+          "dia": 4,
+          "data": "2026-12-29",
+          "anuncios": 17,
+          "videos": 8
+        }
+      ],
+      "status": "estavel",
+      "videos": 8,
+      "lote": "2026-12-25"
     },
     {
-     "anuncios": 17,
-     "data": "2026-12-27",
-     "dia": 2,
-     "videos": 8
+      "anunciosAnunciante": "~180",
+      "anunciosProduto": 30,
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1461870187014633",
+      "checkout": "Wiapy",
+      "detalhe": "Cíntia Ribeiro / Universo Místico",
+      "id": "moldes-santo",
+      "maisAntigo": "12/12/2026",
+      "modelagens": [
+        "Moldes Pombagira/Exu",
+        "Enxoval/saída de santo",
+        "Roupas de festa por orixá/nação"
+      ],
+      "nome": "80 Moldes de Roupas de Santo",
+      "nota": 85,
+      "pagina": "https://portalexpert.site/Moldes-Roupas-de-Santo/",
+      "precoCompleto": "R$27,00",
+      "precoEntrada": "R$10,00",
+      "riscos": "Modelagem real testada em escala, respeito religioso/cultural.",
+      "snapshots": [
+        {
+          "anuncios": 28,
+          "data": "2026-12-25",
+          "dia": 0,
+          "videos": 16
+        },
+        {
+          "anuncios": 27,
+          "data": "2026-12-26",
+          "dia": 1,
+          "videos": 16
+        },
+        {
+          "anuncios": 27,
+          "data": "2026-12-27",
+          "dia": 2,
+          "videos": 16
+        },
+        {
+          "dia": 3,
+          "data": "2026-12-28",
+          "anuncios": 30,
+          "videos": 17
+        },
+        {
+          "dia": 4,
+          "data": "2026-12-29",
+          "anuncios": 30,
+          "videos": 17
+        }
+      ],
+      "status": "estavel",
+      "videos": 17,
+      "lote": "2026-12-25"
     },
     {
-     "dia": 3,
-     "data": "2026-12-28",
-     "anuncios": 17,
-     "videos": 8
+      "anunciosAnunciante": "~22",
+      "anunciosProduto": 22,
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&search_type=page&view_all_page_id=1352210507966083",
+      "checkout": "Wiapy",
+      "detalhe": "Acervodemanuais.tec",
+      "id": "manual-mecanico",
+      "maisAntigo": "27/10/2026",
+      "modelagens": [
+        "Manual visual BSI/BSM/UCH",
+        "Guias de injeção/scanner",
+        "Ponto do motor"
+      ],
+      "nome": "Manual Visual de Desenho Mecânico",
+      "nota": 84,
+      "pagina": "https://manualdesenhomecanico.vercel.app/",
+      "precoCompleto": "R$27,90",
+      "precoEntrada": "R$10,00",
+      "riscos": "Precisão técnica, direitos de imagens, concorrente mais barato. Anúncio mais antigo no limite dos 60 dias.",
+      "snapshots": [
+        {
+          "anuncios": 19,
+          "data": "2026-12-25",
+          "dia": 0,
+          "videos": 10
+        },
+        {
+          "anuncios": 0,
+          "data": "2026-12-26",
+          "dia": 1,
+          "videos": 0
+        },
+        {
+          "anuncios": 0,
+          "data": "2026-12-27",
+          "dia": 2,
+          "videos": 0
+        },
+        {
+          "dia": 3,
+          "data": "2026-12-28",
+          "anuncios": 23,
+          "videos": 14
+        },
+        {
+          "dia": 4,
+          "data": "2026-12-29",
+          "anuncios": 22,
+          "videos": 18
+        }
+      ],
+      "status": "estavel",
+      "videos": 18,
+      "lote": "2026-12-25"
     },
     {
-     "dia": 4,
-     "data": "2026-12-29",
-     "anuncios": 17,
-     "videos": 8
+      "anunciosAnunciante": "~41 (busca, c/ terceiros)",
+      "anunciosProduto": 3,
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Prefeitura%20de%20Contagem%22&search_type=keyword_exact_phrase&media_type=all",
+      "checkout": "Wiapy",
+      "detalhe": "Prefeitura de Contagem 2026 — Elite Concurso",
+      "id": "apostila-contagem",
+      "maisAntigo": "12/11/2026",
+      "modelagens": [
+        "Outro edital municipal IBGP",
+        "Recorte por cargo",
+        "Reta final 30 dias"
+      ],
+      "nome": "Apostila Concurso Contagem",
+      "nota": 83,
+      "pagina": "https://apostilacontagem.site/",
+      "precoCompleto": "R$29,90",
+      "precoEntrada": "R$10,00",
+      "riscos": "Prova em 24/01/2027, janela curta, concorrência forte.",
+      "snapshots": [
+        {
+          "anuncios": 9,
+          "data": "2026-12-25",
+          "dia": 0,
+          "videos": 3
+        },
+        {
+          "anuncios": 14,
+          "data": "2026-12-26",
+          "dia": 1,
+          "videos": 3
+        },
+        {
+          "anuncios": 14,
+          "data": "2026-12-27",
+          "dia": 2,
+          "videos": 3
+        },
+        {
+          "dia": 3,
+          "data": "2026-12-28",
+          "anuncios": 3,
+          "videos": 3
+        },
+        {
+          "dia": 4,
+          "data": "2026-12-29",
+          "anuncios": 3,
+          "videos": 3
+        }
+      ],
+      "status": "estavel",
+      "videos": 3,
+      "lote": "2026-12-25"
+    },
+    {
+      "anunciosAnunciante": "~400",
+      "anunciosProduto": 18,
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=235850109592181",
+      "checkout": "Wiapy",
+      "detalhe": "Chef Joyce Ferreira",
+      "id": "geladinhos",
+      "maisAntigo": "21/11/2026",
+      "modelagens": [
+        "Sacolés alcoólicos/festas",
+        "Geladinhos fit/proteicos",
+        "Picolés infantis com etiquetas"
+      ],
+      "nome": "Geladinhos Gourmet",
+      "nota": 82,
+      "pagina": "https://geladinho.jeitocertoofc.shop/",
+      "precoCompleto": "R$27,90",
+      "precoEntrada": "R$10,00",
+      "riscos": "Mínimo de anúncios, sazonalidade de verão, alegações de lucro. Total lido em 27/12 pelo filtro picolés (8, igual ao Dia 0); listagem geral do anunciante trava na paginação.",
+      "snapshots": [
+        {
+          "anuncios": 8,
+          "data": "2026-12-25",
+          "dia": 0,
+          "videos": 8
+        },
+        {
+          "anuncios": 8,
+          "data": "2026-12-27",
+          "dia": 2,
+          "videos": 8
+        },
+        {
+          "dia": 3,
+          "data": "2026-12-28",
+          "anuncios": 18,
+          "videos": 18
+        },
+        {
+          "dia": 4,
+          "data": "2026-12-29",
+          "anuncios": 18,
+          "videos": 18
+        }
+      ],
+      "status": "estavel",
+      "videos": 18,
+      "lote": "2026-12-25"
+    },
+    {
+      "anunciosAnunciante": "~13",
+      "anunciosProduto": 13,
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=103060451081597",
+      "checkout": "Cakto",
+      "detalhe": "Instrumentais e bandejas — Mary Barbosa",
+      "id": "fichas-odonto",
+      "maisAntigo": "13/11/2026",
+      "modelagens": [
+        "Fichas de dentística/restauração",
+        "Instrumentais de prótese/ortodontia",
+        "Biossegurança/esterilização"
+      ],
+      "nome": "Fichas Odontológicas",
+      "nota": 81,
+      "pagina": "https://meuguia.site/",
+      "precoCompleto": "R$24,99",
+      "precoEntrada": "R$10,99",
+      "riscos": "Precisão clínica, direitos de imagem, 15 anúncios de 1 dia.",
+      "snapshots": [
+        {
+          "anuncios": 19,
+          "data": "2026-12-25",
+          "dia": 0,
+          "videos": 19
+        },
+        {
+          "anuncios": 19,
+          "data": "2026-12-26",
+          "dia": 1,
+          "videos": 19
+        },
+        {
+          "anuncios": 19,
+          "data": "2026-12-27",
+          "dia": 2,
+          "videos": 19
+        },
+        {
+          "dia": 3,
+          "data": "2026-12-28",
+          "anuncios": 19,
+          "videos": 19
+        },
+        {
+          "dia": 4,
+          "data": "2026-12-29",
+          "anuncios": 13,
+          "videos": 13
+        }
+      ],
+      "status": "caindo",
+      "videos": 13,
+      "lote": "2026-12-25"
+    },
+    {
+      "anunciosAnunciante": "~7",
+      "anunciosProduto": 7,
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Patamundo%22&search_type=keyword_exact_phrase&media_type=all",
+      "checkout": "Kiwify",
+      "detalhe": "Criative Mundo",
+      "id": "minibooks",
+      "maisAntigo": "09/12/2026",
+      "modelagens": [
+        "Minibooks profissões 3D",
+        "Animais do Brasil",
+        "Datas comemorativas escolares"
+      ],
+      "nome": "Minibooks Patamundo",
+      "nota": 80,
+      "pagina": "https://criativemundo.lovable.app/minibooks",
+      "precoCompleto": "R$24,90",
+      "precoEntrada": "R$8,90",
+      "riscos": "Teste de montagem, arte própria. Caiu para 7 em 29/12 (1 novo de 28/12); preço avulso não exibido na página em 29/12, completo R$24,90 confirmado.",
+      "snapshots": [
+        {
+          "anuncios": 10,
+          "data": "2026-12-25",
+          "dia": 0,
+          "videos": 9
+        },
+        {
+          "anuncios": 9,
+          "data": "2026-12-26",
+          "dia": 1,
+          "videos": 9
+        },
+        {
+          "anuncios": 10,
+          "data": "2026-12-27",
+          "dia": 2,
+          "videos": 10
+        },
+        {
+          "dia": 3,
+          "data": "2026-12-28",
+          "anuncios": 10,
+          "videos": 10
+        },
+        {
+          "dia": 4,
+          "data": "2026-12-29",
+          "anuncios": 7,
+          "videos": 7
+        }
+      ],
+      "status": "caindo",
+      "videos": 7,
+      "lote": "2026-12-25"
+    },
+    {
+      "anunciosAnunciante": "~56",
+      "anunciosProduto": 30,
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1317235804801190",
+      "checkout": "Cakto",
+      "detalhe": "+25 mil materiais",
+      "id": "portal-pedagogia",
+      "maisAntigo": "09/12/2026",
+      "modelagens": [
+        "PLR atividades bíblicas infantis",
+        "PLR alfabetização TEA/TDAH",
+        "PLR educação financeira kids"
+      ],
+      "nome": "Portal da Pedagogia PLR",
+      "nota": 78,
+      "pagina": "https://www.portaldapedagogia.com.br/",
+      "precoCompleto": "R$27,90",
+      "precoEntrada": "R$10,00",
+      "riscos": "Não prometer 25 mil arquivos próprios, direitos autorais, saturação de PLR.",
+      "snapshots": [
+        {
+          "anuncios": 31,
+          "data": "2026-12-25",
+          "dia": 0,
+          "videos": 10
+        },
+        {
+          "anuncios": 30,
+          "data": "2026-12-26",
+          "dia": 1,
+          "videos": 9
+        },
+        {
+          "anuncios": 30,
+          "data": "2026-12-27",
+          "dia": 2,
+          "videos": 9
+        },
+        {
+          "dia": 3,
+          "data": "2026-12-28",
+          "anuncios": 30,
+          "videos": 9
+        },
+        {
+          "dia": 4,
+          "data": "2026-12-29",
+          "anuncios": 30,
+          "videos": 9
+        }
+      ],
+      "status": "estavel",
+      "videos": 9,
+      "lote": "2026-12-25"
+    },
+    {
+      "anunciosAnunciante": "~5",
+      "anunciosProduto": 5,
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=294003273802623",
+      "checkout": "Cakto",
+      "detalhe": "Luminárias Lucrativas em PVC",
+      "id": "luminarias",
+      "maisAntigo": "15/12/2026",
+      "modelagens": [
+        "Luminárias de papel para festas infantis",
+        "Abajures/porta-velas em MDF",
+        "Lanternas sazonais"
+      ],
+      "nome": "Luminárias em PVC",
+      "nota": 70,
+      "pagina": "https://topluminarias.online/",
+      "precoCompleto": "R$27,90",
+      "precoEntrada": "R$10,00",
+      "riscos": "Mínimo de anúncios no mesmo dia, divergência de preço no checkout, segurança elétrica.",
+      "snapshots": [
+        {
+          "anuncios": 8,
+          "data": "2026-12-25",
+          "dia": 0,
+          "videos": 5
+        },
+        {
+          "anuncios": 8,
+          "data": "2026-12-26",
+          "dia": 1,
+          "videos": 5
+        },
+        {
+          "anuncios": 8,
+          "data": "2026-12-27",
+          "dia": 2,
+          "videos": 5
+        },
+        {
+          "dia": 3,
+          "data": "2026-12-28",
+          "anuncios": 8,
+          "videos": 5
+        },
+        {
+          "dia": 4,
+          "data": "2026-12-29",
+          "anuncios": 5,
+          "videos": 2
+        }
+      ],
+      "status": "caindo",
+      "videos": 2,
+      "lote": "2026-12-25"
+    },
+    {
+      "id": "mostra-literaria",
+      "nome": "Projeto Mostra Literária Encantada",
+      "detalhe": "Patricia Silva Santos",
+      "nota": 85,
+      "anunciosProduto": 26,
+      "anunciosAnunciante": "29",
+      "videos": 19,
+      "maisAntigo": "14/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$22,90",
+      "checkout": "Cakto",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Mostra%20Liter%C3%A1ria%22&search_type=keyword_exact_phrase&media_type=all",
+      "pagina": "https://mostraliterariaencantada.portalcriativo.online/",
+      "modelagens": [
+        "Mostra enxuta EI+Fund I",
+        "Semana da Leitura/Feira do Livro",
+        "Sarau/Noite de Autógrafos"
+      ],
+      "riscos": "Sazonalidade escolar, 29 criativos = saturação/cópia, direitos autorais dos textos.",
+      "lote": "2026-12-26",
+      "status": "caindo",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-26",
+          "anuncios": 29,
+          "videos": 19
+        },
+        {
+          "dia": 1,
+          "data": "2026-12-27",
+          "anuncios": 26,
+          "videos": 19
+        }
+      ]
+    },
+    {
+      "id": "slides-quimica",
+      "nome": "+300 Slides de Química",
+      "detalhe": "Química na Prática",
+      "nota": 84,
+      "anunciosProduto": 21,
+      "anunciosAnunciante": "~21",
+      "videos": 21,
+      "maisAntigo": "10/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$23,90",
+      "checkout": "Cakto",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1536028632921491&search_type=page&media_type=all",
+      "pagina": "https://slides-de-quimica-taupe.vercel.app/",
+      "modelagens": [
+        "+300 Slides de Física",
+        "Slides de Biologia ENEM por tema",
+        "Slides de Matemática Fundamental por bimestre"
+      ],
+      "riscos": "Família \"na Prática\" repete o molde em várias matérias, saturação próxima.",
+      "lote": "2026-12-26",
+      "status": "escalando",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-26",
+          "anuncios": 21,
+          "videos": 19
+        },
+        {
+          "dia": 1,
+          "data": "2026-12-27",
+          "anuncios": 21,
+          "videos": 21
+        }
+      ]
+    },
+    {
+      "id": "caixa-psicopedagoga",
+      "nome": "Caixa da Psicopedagoga",
+      "detalhe": "+250 atividades/fichas PDF",
+      "nota": 83,
+      "anunciosProduto": 22,
+      "anunciosAnunciante": "22",
+      "videos": 13,
+      "maisAntigo": "20/11/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$22,90",
+      "checkout": "Ticto",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Caixa%20da%20Psicopedagoga%22&search_type=keyword_exact_phrase",
+      "pagina": "https://caixadapsicopedagoga.vercel.app/",
+      "modelagens": [
+        "Caixa da Fonoaudióloga",
+        "Terapeuta ABA/TO",
+        "Professora do AEE"
+      ],
+      "riscos": "Concorrente mesmo nome, alegações clínicas, saturação.",
+      "lote": "2026-12-26",
+      "status": "estavel",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-26",
+          "anuncios": 22,
+          "videos": 13
+        },
+        {
+          "dia": 1,
+          "data": "2026-12-27",
+          "anuncios": 22,
+          "videos": 13
+        }
+      ]
+    },
+    {
+      "id": "slides-ingles",
+      "nome": "+800 Slides para aulas de Inglês",
+      "detalhe": "Jéssica Oliveira/Alencar",
+      "nota": 82,
+      "anunciosProduto": 16,
+      "anunciosAnunciante": "20",
+      "videos": 16,
+      "maisAntigo": "25/11/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$26,90",
+      "checkout": "Wiapy",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1079543025232215",
+      "pagina": "https://slides-de-ingles.vercel.app/",
+      "modelagens": [
+        "Slides de Espanhol",
+        "Inglês Fund I",
+        "Kit para particulares"
+      ],
+      "riscos": "Promessa +700/+800/+1.000 inconsistente, depoimentos fictícios.",
+      "lote": "2026-12-26",
+      "status": "caindo",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-26",
+          "anuncios": 20,
+          "videos": 20
+        },
+        {
+          "dia": 1,
+          "data": "2026-12-27",
+          "anuncios": 16,
+          "videos": 16
+        }
+      ]
+    },
+    {
+      "id": "sem-tela",
+      "nome": "10 Minutos Sem Tela",
+      "detalhe": "+120 Atividades · Fundação Educa Azul",
+      "nota": 81,
+      "anunciosProduto": 9,
+      "anunciosAnunciante": "~19",
+      "videos": 9,
+      "maisAntigo": "03/12/2026",
+      "precoEntrada": "R$9,90",
+      "precoCompleto": "R$29,90",
+      "checkout": "Kirvano",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Funda%C3%A7%C3%A3o%20Educa%20Azul%22&search_type=keyword_exact_phrase&media_type=all",
+      "pagina": "https://fundacaoeducaazul.site/",
+      "modelagens": [
+        "Por faixa etária",
+        "Sala de aula",
+        "Férias/viagem"
+      ],
+      "riscos": "Claims TDAH/autismo/\"7 dias\", marca \"Fundação\", taxa no checkout.",
+      "lote": "2026-12-26",
+      "status": "caindo",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-26",
+          "anuncios": 11,
+          "videos": 11
+        },
+        {
+          "dia": 1,
+          "data": "2026-12-27",
+          "anuncios": 9,
+          "videos": 9
+        }
+      ]
+    },
+    {
+      "id": "codigo-penal",
+      "nome": "Código Penal Explicado",
+      "detalhe": "361 artigos em português simples · Marina Alves",
+      "nota": 79,
+      "anunciosProduto": 11,
+      "anunciosAnunciante": "~16",
+      "videos": 7,
+      "maisAntigo": "05/11/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$27,00",
+      "checkout": "Lowify",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1275680388966289&search_type=page&media_type=all",
+      "pagina": "https://universodoconhecimento.shop/codigo-penal/",
+      "modelagens": [
+        "CPP explicado",
+        "CLT explicada",
+        "CTB/ECA linguagem simples"
+      ],
+      "riscos": "Revisão/atualização jurídica, concorrência de preparatórios.",
+      "lote": "2026-12-26",
+      "status": "estavel",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-26",
+          "anuncios": 11,
+          "videos": 6
+        },
+        {
+          "dia": 1,
+          "data": "2026-12-27",
+          "anuncios": 11,
+          "videos": 7
+        }
+      ]
+    },
+    {
+      "id": "biblioteca-caminhoes",
+      "nome": "Biblioteca Técnica de Caminhões",
+      "detalhe": "Manuais/diagramas elétricos",
+      "nota": 78,
+      "anunciosProduto": 21,
+      "anunciosAnunciante": "18",
+      "videos": 21,
+      "maisAntigo": "06/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$27,00",
+      "checkout": "Wiapy",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1390424357481869",
+      "pagina": "https://bibliotecadecaminhoes.com.br/",
+      "modelagens": [
+        "Motos",
+        "Máquinas Agrícolas",
+        "Ônibus/Vans"
+      ],
+      "riscos": "Direitos autorais de manuais de montadoras, claim \"12.000+ arquivos\".",
+      "lote": "2026-12-26",
+      "status": "escalando",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-26",
+          "anuncios": 18,
+          "videos": 18
+        },
+        {
+          "dia": 1,
+          "data": "2026-12-27",
+          "anuncios": 21,
+          "videos": 21
+        }
+      ]
+    },
+    {
+      "id": "estudos-biblicos-adolescentes",
+      "nome": "52 Estudos Bíblicos para Líderes de Adolescentes",
+      "detalhe": "Estudos prontos para igreja",
+      "nota": 78,
+      "anunciosProduto": 13,
+      "anunciosAnunciante": "13",
+      "videos": 13,
+      "maisAntigo": "08/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$29,00",
+      "checkout": "Kavoo",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&q=%2252%20estudos%20b%C3%ADblicos%22&search_type=keyword_exact_phrase",
+      "pagina": "https://estudosbiblicosadolescentes.online/",
+      "modelagens": [
+        "Jovens universitários",
+        "Casais",
+        "EBD pré-adolescentes"
+      ],
+      "riscos": "Histórico curto, concentração em 24/12, revisão doutrinária.",
+      "lote": "2026-12-26",
+      "status": "estavel",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-26",
+          "anuncios": 13,
+          "videos": 13
+        },
+        {
+          "dia": 1,
+          "data": "2026-12-27",
+          "anuncios": 13,
+          "videos": 13
+        }
+      ]
+    },
+    {
+      "id": "planos-hidroginastica",
+      "nome": "+300 Planos de Aula de Hidroginástica",
+      "detalhe": "Jane Dantas",
+      "nota": 77,
+      "anunciosProduto": 20,
+      "anunciosAnunciante": "13",
+      "videos": 20,
+      "maisAntigo": "13/12/2026",
+      "precoEntrada": "R$9,99",
+      "precoCompleto": "R$27,00",
+      "checkout": "Wiapy",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=697157623491059",
+      "pagina": "https://planos-de-hidroginastica.vercel.app/",
+      "modelagens": [
+        "Idosos 60+",
+        "Pilates/funcional idosos",
+        "Alongamento para professores"
+      ],
+      "riscos": "Muito nova, impressões baixas, copy repetida.",
+      "lote": "2026-12-26",
+      "status": "escalando",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-26",
+          "anuncios": 13,
+          "videos": 12
+        },
+        {
+          "dia": 1,
+          "data": "2026-12-27",
+          "anuncios": 20,
+          "videos": 20
+        }
+      ]
+    },
+    {
+      "id": "retrato-croche",
+      "nome": "Retrato em Crochê",
+      "detalhe": "Ateliê Mãos de Fada",
+      "nota": 76,
+      "anunciosProduto": 11,
+      "anunciosAnunciante": "14",
+      "videos": 5,
+      "maisAntigo": "20/11/2026",
+      "precoEntrada": "R$10,90",
+      "precoCompleto": "R$29,90",
+      "checkout": "Applefy",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Retrato%20em%20Croch%C3%AA%22&search_type=keyword_exact_phrase&media_type=all",
+      "pagina": "https://retratoemcroche.applefy.pro/",
+      "modelagens": [
+        "Retrato de pet",
+        "Casal/bebê manta",
+        "Ponto cruz/bordado"
+      ],
+      "riscos": "Exige gerador foto→gráfico, qualidade da conversão, direitos sobre fotos.",
+      "lote": "2026-12-26",
+      "status": "caindo",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-26",
+          "anuncios": 14,
+          "videos": 6
+        },
+        {
+          "dia": 1,
+          "data": "2026-12-27",
+          "anuncios": 11,
+          "videos": 5
+        }
+      ]
+    },
+    {
+      "id": "primeira-semana-pronta",
+      "nome": "Primeira Semana Pronta — Educação Infantil",
+      "detalhe": "Prof. Luciana Martins",
+      "nota": 82,
+      "anunciosProduto": 21,
+      "anunciosAnunciante": "21",
+      "videos": 18,
+      "maisAntigo": "16/12/2026",
+      "precoEntrada": "R$9,90",
+      "precoCompleto": "R$24,90",
+      "checkout": "Cakto",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1459149577283982&search_type=page",
+      "pagina": "https://primeirasemanapronta.online/",
+      "modelagens": [
+        "Primeira Semana Berçário/Creche (0–3 anos)",
+        "Primeira Semana Ensino Fundamental I",
+        "Volta às Aulas 2º semestre / adaptação de alunos novos"
+      ],
+      "riscos": "Sazonalidade forte (pico jan/fev), concorrência de kits de volta às aulas, direitos de ilustrações.",
+      "lote": "2026-12-27",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-27",
+          "anuncios": 21,
+          "videos": 18
+        }
+      ]
+    },
+    {
+      "id": "matematica-4-operacoes",
+      "nome": "Matemática 4 Operações (1º ao 5º ano)",
+      "detalhe": "Lição Kids",
+      "nota": 85,
+      "anunciosProduto": 9,
+      "anunciosAnunciante": "~28 (vários produtos)",
+      "videos": 9,
+      "maisAntigo": "17/11/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$27,00",
+      "checkout": "Alfacademi",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&q=%22Li%C3%A7%C3%A3o%20Kids%22&search_type=keyword_exact_phrase",
+      "pagina": "https://matematica.licaokids.com.br/",
+      "modelagens": [
+        "Frações e decimais 4º–5º ano com gabarito",
+        "Problemas de matemática do cotidiano 1º–5º ano",
+        "Tabuada + contas armadas em níveis"
+      ],
+      "riscos": "Nicho saturado de apostilas infantis; anunciante com catálogo amplo pode rotacionar criativos.",
+      "lote": "2026-12-28",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-28",
+          "anuncios": 9,
+          "videos": 9
+        }
+      ]
+    },
+    {
+      "id": "mini-calendarios-2027",
+      "nome": "+300 Mini Calendários Personalizados 2027",
+      "detalhe": "Mega Arte Papelaria",
+      "nota": 77,
+      "anunciosProduto": 10,
+      "anunciosAnunciante": "10",
+      "videos": 10,
+      "maisAntigo": "17/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$22,90",
+      "checkout": "GGCheckout",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22vers%C3%ADculos%20para%20imprimir%22&search_type=keyword_exact_phrase&media_type=all",
+      "pagina": "https://caminhovivamelhor.com.br/minicalendarios/",
+      "modelagens": [
+        "Mini calendários 2027 por profissão para brindes",
+        "Versão cristã com versículo e oração mensal",
+        "Kit revenda janeiro: mini calendário + bloquinho + embalagem"
+      ],
+      "riscos": "Sazonalidade extrema dez–jan (produto datado 2027); escala de anúncios de 2 dias; saturação em papelaria.",
+      "lote": "2026-12-28",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-28",
+          "anuncios": 10,
+          "videos": 10
+        }
+      ]
+    },
+    {
+      "id": "gramatica-com-filmes",
+      "nome": "Kit Gramática com Filmes (6º ao 9º ano)",
+      "detalhe": "Nexo do Saber / Atividades Diversas",
+      "nota": 77,
+      "anunciosProduto": 10,
+      "anunciosAnunciante": "10",
+      "videos": 7,
+      "maisAntigo": "25/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$24,90",
+      "checkout": "Próprio (total exibiu R$0,00)",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&q=%22Gram%C3%A1tica%20com%20Filmes%22&search_type=keyword_exact_phrase",
+      "pagina": "https://gramaticaemfilmes.atividadesdiversas.online/",
+      "modelagens": [
+        "Interpretação de texto com filmes 6º–9º ano",
+        "Gramática com séries/desenhos 4º–5º ano",
+        "Literatura brasileira com filmes + questões estilo prova"
+      ],
+      "riscos": "Oferta de 3 dias (pode ser teste); checkout exibiu total R$0,00; direitos de imagem de filmes.",
+      "lote": "2026-12-28",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-28",
+          "anuncios": 10,
+          "videos": 7
+        }
+      ]
+    },
+    {
+      "id": "arte-sem-improviso",
+      "nome": "Arte Sem Improviso — Aulas de Arte Prontas",
+      "detalhe": "Adalgisa mendes · Fundamental 1",
+      "nota": 72,
+      "anunciosProduto": 8,
+      "anunciosAnunciante": "8",
+      "videos": 6,
+      "maisAntigo": "23/12/2026",
+      "precoEntrada": "R$10,99",
+      "precoCompleto": "R$29,99",
+      "checkout": "Cakto",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22aulas%20de%20arte%20prontas%22&search_type=keyword_exact_phrase&media_type=all",
+      "pagina": "https://arte-sem-improviso-nova.netlify.app/",
+      "modelagens": [
+        "Arte Sem Improviso Fundamental 2/médio",
+        "Música/teatro/dança prontos BNCC",
+        "Educação física sem improviso anos iniciais"
+      ],
+      "riscos": "Oferta de 5 dias pode ser teste; página Netlify; concorrência de slides prontos.",
+      "lote": "2026-12-28",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-28",
+          "anuncios": 8,
+          "videos": 6
+        }
+      ]
+    },
+    {
+      "id": "kit-volta-as-aulas-bruna",
+      "nome": "Kit Volta às Aulas 2027 — Material Escolar Personalizado",
+      "detalhe": "Bruna Silva · modelos escolares para revenda",
+      "nota": 78,
+      "anunciosProduto": 9,
+      "anunciosAnunciante": "9",
+      "videos": 3,
+      "maisAntigo": "11/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$24,90",
+      "checkout": "Cakto",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22modelos%20escolares%22&search_type=keyword_exact_phrase&media_type=all",
+      "pagina": "https://brunasilvadigital.site/",
+      "modelagens": [
+        "Kit combinando capa+etiquetas+marcador no mesmo tema",
+        "Versão por série/idade (berçário ao fundamental)",
+        "Kit revenda janeiro com tags e cartão SUS"
+      ],
+      "riscos": "Sazonalidade forte de janeiro; concorrência a R$4,90 no mesmo termo; taxa Cakto eleva total.",
+      "lote": "2026-12-29",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-29",
+          "anuncios": 9,
+          "videos": 3
+        }
+      ]
+    },
+    {
+      "id": "slides-fisica",
+      "nome": "+300 Slides de Física",
+      "detalhe": "Física Simplificada · 150/300 slides",
+      "nota": 76,
+      "anunciosProduto": 10,
+      "anunciosAnunciante": "10",
+      "videos": 10,
+      "maisAntigo": "28/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$27,00",
+      "checkout": "Cakto",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&search_type=keyword_exact_phrase&q=%22slides%20de%20f%C3%ADsica%22",
+      "pagina": "https://slidesfisica-educa.vercel.app/",
+      "modelagens": [
+        "Slides por matéria/ano com básico metade do conteúdo",
+        "Ângulo domingo planejando aula + demonstração em vídeo",
+        "Completo com bônus de exercícios"
+      ],
+      "riscos": "10 anúncios todos de 28/12 (teste de 1 dia, sem histórico); taxa de checkout; depoimentos não verificados.",
+      "lote": "2026-12-29",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-29",
+          "anuncios": 10,
+          "videos": 10
+        }
+      ]
+    },
+    {
+      "id": "teatro-kamishibai",
+      "nome": "Teatro Kamishibai — 31 Histórias",
+      "detalhe": "Ludo Kids · teatrinho de papel japonês",
+      "nota": 72,
+      "anunciosProduto": 8,
+      "anunciosAnunciante": "8",
+      "videos": 6,
+      "maisAntigo": "12/11/2026",
+      "precoEntrada": "R$9,90",
+      "precoCompleto": "R$27,00",
+      "checkout": "Wiapy",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22hist%C3%B3rias%20prontas%22&search_type=keyword_exact_phrase&media_type=all",
+      "pagina": "https://teatro-kamishibai.vercel.app/",
+      "modelagens": [
+        "Histórias bíblicas/fábulas Kamishibai para EBD e catequese",
+        "Pacote por datas comemorativas escolares",
+        "Contação + atividades de alfabetização/interpretação"
+      ],
+      "riscos": "Nicho pequeno, depende de impressão/montagem; piso de 8 anúncios e sem card novo em dezembro na leva inicial; direitos de histórias/ilustrações.",
+      "lote": "2026-12-29",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-29",
+          "anuncios": 8,
+          "videos": 6
+        }
+      ]
     }
-   ],
-   "status": "estavel",
-   "videos": 8,
-   "lote": "2026-12-25"
-  },
-  {
-   "anunciosAnunciante": "~180",
-   "anunciosProduto": 30,
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1461870187014633",
-   "checkout": "Wiapy",
-   "detalhe": "Cíntia Ribeiro / Universo Místico",
-   "id": "moldes-santo",
-   "maisAntigo": "12/12/2026",
-   "modelagens": [
-    "Moldes Pombagira/Exu",
-    "Enxoval/saída de santo",
-    "Roupas de festa por orixá/nação"
-   ],
-   "nome": "80 Moldes de Roupas de Santo",
-   "nota": 85,
-   "pagina": "https://portalexpert.site/Moldes-Roupas-de-Santo/",
-   "precoCompleto": "R$27,00",
-   "precoEntrada": "R$10,00",
-   "riscos": "Modelagem real testada em escala, respeito religioso/cultural.",
-   "snapshots": [
-    {
-     "anuncios": 28,
-     "data": "2026-12-25",
-     "dia": 0,
-     "videos": 16
-    },
-    {
-     "anuncios": 27,
-     "data": "2026-12-26",
-     "dia": 1,
-     "videos": 16
-    },
-    {
-     "anuncios": 27,
-     "data": "2026-12-27",
-     "dia": 2,
-     "videos": 16
-    },
-    {
-     "dia": 3,
-     "data": "2026-12-28",
-     "anuncios": 30,
-     "videos": 17
-    },
-    {
-     "dia": 4,
-     "data": "2026-12-29",
-     "anuncios": 30,
-     "videos": 17
-    }
-   ],
-   "status": "estavel",
-   "videos": 17,
-   "lote": "2026-12-25"
-  },
-  {
-   "anunciosAnunciante": "~22",
-   "anunciosProduto": 22,
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&search_type=page&view_all_page_id=1352210507966083",
-   "checkout": "Wiapy",
-   "detalhe": "Acervodemanuais.tec",
-   "id": "manual-mecanico",
-   "maisAntigo": "27/10/2026",
-   "modelagens": [
-    "Manual visual BSI/BSM/UCH",
-    "Guias de injeção/scanner",
-    "Ponto do motor"
-   ],
-   "nome": "Manual Visual de Desenho Mecânico",
-   "nota": 84,
-   "pagina": "https://manualdesenhomecanico.vercel.app/",
-   "precoCompleto": "R$27,90",
-   "precoEntrada": "R$10,00",
-   "riscos": "Precisão técnica, direitos de imagens, concorrente mais barato. Anúncio mais antigo no limite dos 60 dias.",
-   "snapshots": [
-    {
-     "anuncios": 19,
-     "data": "2026-12-25",
-     "dia": 0,
-     "videos": 10
-    },
-    {
-     "anuncios": 0,
-     "data": "2026-12-26",
-     "dia": 1,
-     "videos": 0
-    },
-    {
-     "anuncios": 0,
-     "data": "2026-12-27",
-     "dia": 2,
-     "videos": 0
-    },
-    {
-     "dia": 3,
-     "data": "2026-12-28",
-     "anuncios": 23,
-     "videos": 14
-    },
-    {
-     "dia": 4,
-     "data": "2026-12-29",
-     "anuncios": 22,
-     "videos": 18
-    }
-   ],
-   "status": "estavel",
-   "videos": 18,
-   "lote": "2026-12-25"
-  },
-  {
-   "anunciosAnunciante": "~41 (busca, c/ terceiros)",
-   "anunciosProduto": 3,
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Prefeitura%20de%20Contagem%22&search_type=keyword_exact_phrase&media_type=all",
-   "checkout": "Wiapy",
-   "detalhe": "Prefeitura de Contagem 2026 — Elite Concurso",
-   "id": "apostila-contagem",
-   "maisAntigo": "12/11/2026",
-   "modelagens": [
-    "Outro edital municipal IBGP",
-    "Recorte por cargo",
-    "Reta final 30 dias"
-   ],
-   "nome": "Apostila Concurso Contagem",
-   "nota": 83,
-   "pagina": "https://apostilacontagem.site/",
-   "precoCompleto": "R$29,90",
-   "precoEntrada": "R$10,00",
-   "riscos": "Prova em 24/01/2027, janela curta, concorrência forte.",
-   "snapshots": [
-    {
-     "anuncios": 9,
-     "data": "2026-12-25",
-     "dia": 0,
-     "videos": 3
-    },
-    {
-     "anuncios": 14,
-     "data": "2026-12-26",
-     "dia": 1,
-     "videos": 3
-    },
-    {
-     "anuncios": 14,
-     "data": "2026-12-27",
-     "dia": 2,
-     "videos": 3
-    },
-    {
-     "dia": 3,
-     "data": "2026-12-28",
-     "anuncios": 3,
-     "videos": 3
-    },
-    {
-     "dia": 4,
-     "data": "2026-12-29",
-     "anuncios": 3,
-     "videos": 3
-    }
-   ],
-   "status": "estavel",
-   "videos": 3,
-   "lote": "2026-12-25"
-  },
-  {
-   "anunciosAnunciante": "~400",
-   "anunciosProduto": 18,
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=235850109592181",
-   "checkout": "Wiapy",
-   "detalhe": "Chef Joyce Ferreira",
-   "id": "geladinhos",
-   "maisAntigo": "21/11/2026",
-   "modelagens": [
-    "Sacolés alcoólicos/festas",
-    "Geladinhos fit/proteicos",
-    "Picolés infantis com etiquetas"
-   ],
-   "nome": "Geladinhos Gourmet",
-   "nota": 82,
-   "pagina": "https://geladinho.jeitocertoofc.shop/",
-   "precoCompleto": "R$27,90",
-   "precoEntrada": "R$10,00",
-   "riscos": "Mínimo de anúncios, sazonalidade de verão, alegações de lucro. Total lido em 27/12 pelo filtro picolés (8, igual ao Dia 0); listagem geral do anunciante trava na paginação.",
-   "snapshots": [
-    {
-     "anuncios": 8,
-     "data": "2026-12-25",
-     "dia": 0,
-     "videos": 8
-    },
-    {
-     "anuncios": 8,
-     "data": "2026-12-27",
-     "dia": 2,
-     "videos": 8
-    },
-    {
-     "dia": 3,
-     "data": "2026-12-28",
-     "anuncios": 18,
-     "videos": 18
-    },
-    {
-     "dia": 4,
-     "data": "2026-12-29",
-     "anuncios": 18,
-     "videos": 18
-    }
-   ],
-   "status": "estavel",
-   "videos": 18,
-   "lote": "2026-12-25"
-  },
-  {
-   "anunciosAnunciante": "~13",
-   "anunciosProduto": 13,
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=103060451081597",
-   "checkout": "Cakto",
-   "detalhe": "Instrumentais e bandejas — Mary Barbosa",
-   "id": "fichas-odonto",
-   "maisAntigo": "13/11/2026",
-   "modelagens": [
-    "Fichas de dentística/restauração",
-    "Instrumentais de prótese/ortodontia",
-    "Biossegurança/esterilização"
-   ],
-   "nome": "Fichas Odontológicas",
-   "nota": 81,
-   "pagina": "https://meuguia.site/",
-   "precoCompleto": "R$24,99",
-   "precoEntrada": "R$10,99",
-   "riscos": "Precisão clínica, direitos de imagem, 15 anúncios de 1 dia.",
-   "snapshots": [
-    {
-     "anuncios": 19,
-     "data": "2026-12-25",
-     "dia": 0,
-     "videos": 19
-    },
-    {
-     "anuncios": 19,
-     "data": "2026-12-26",
-     "dia": 1,
-     "videos": 19
-    },
-    {
-     "anuncios": 19,
-     "data": "2026-12-27",
-     "dia": 2,
-     "videos": 19
-    },
-    {
-     "dia": 3,
-     "data": "2026-12-28",
-     "anuncios": 19,
-     "videos": 19
-    },
-    {
-     "dia": 4,
-     "data": "2026-12-29",
-     "anuncios": 13,
-     "videos": 13
-    }
-   ],
-   "status": "caindo",
-   "videos": 13,
-   "lote": "2026-12-25"
-  },
-  {
-   "anunciosAnunciante": "~7",
-   "anunciosProduto": 7,
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Patamundo%22&search_type=keyword_exact_phrase&media_type=all",
-   "checkout": "Kiwify",
-   "detalhe": "Criative Mundo",
-   "id": "minibooks",
-   "maisAntigo": "09/12/2026",
-   "modelagens": [
-    "Minibooks profissões 3D",
-    "Animais do Brasil",
-    "Datas comemorativas escolares"
-   ],
-   "nome": "Minibooks Patamundo",
-   "nota": 80,
-   "pagina": "https://criativemundo.lovable.app/minibooks",
-   "precoCompleto": "R$24,90",
-   "precoEntrada": "R$8,90",
-   "riscos": "Teste de montagem, arte própria. Caiu para 7 em 29/12 (1 novo de 28/12); preço avulso não exibido na página em 29/12, completo R$24,90 confirmado.",
-   "snapshots": [
-    {
-     "anuncios": 10,
-     "data": "2026-12-25",
-     "dia": 0,
-     "videos": 9
-    },
-    {
-     "anuncios": 9,
-     "data": "2026-12-26",
-     "dia": 1,
-     "videos": 9
-    },
-    {
-     "anuncios": 10,
-     "data": "2026-12-27",
-     "dia": 2,
-     "videos": 10
-    },
-    {
-     "dia": 3,
-     "data": "2026-12-28",
-     "anuncios": 10,
-     "videos": 10
-    },
-    {
-     "dia": 4,
-     "data": "2026-12-29",
-     "anuncios": 7,
-     "videos": 7
-    }
-   ],
-   "status": "caindo",
-   "videos": 7,
-   "lote": "2026-12-25"
-  },
-  {
-   "anunciosAnunciante": "~56",
-   "anunciosProduto": 30,
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1317235804801190",
-   "checkout": "Cakto",
-   "detalhe": "+25 mil materiais",
-   "id": "portal-pedagogia",
-   "maisAntigo": "09/12/2026",
-   "modelagens": [
-    "PLR atividades bíblicas infantis",
-    "PLR alfabetização TEA/TDAH",
-    "PLR educação financeira kids"
-   ],
-   "nome": "Portal da Pedagogia PLR",
-   "nota": 78,
-   "pagina": "https://www.portaldapedagogia.com.br/",
-   "precoCompleto": "R$27,90",
-   "precoEntrada": "R$10,00",
-   "riscos": "Não prometer 25 mil arquivos próprios, direitos autorais, saturação de PLR.",
-   "snapshots": [
-    {
-     "anuncios": 31,
-     "data": "2026-12-25",
-     "dia": 0,
-     "videos": 10
-    },
-    {
-     "anuncios": 30,
-     "data": "2026-12-26",
-     "dia": 1,
-     "videos": 9
-    },
-    {
-     "anuncios": 30,
-     "data": "2026-12-27",
-     "dia": 2,
-     "videos": 9
-    },
-    {
-     "dia": 3,
-     "data": "2026-12-28",
-     "anuncios": 30,
-     "videos": 9
-    },
-    {
-     "dia": 4,
-     "data": "2026-12-29",
-     "anuncios": 30,
-     "videos": 9
-    }
-   ],
-   "status": "estavel",
-   "videos": 9,
-   "lote": "2026-12-25"
-  },
-  {
-   "anunciosAnunciante": "~5",
-   "anunciosProduto": 5,
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=294003273802623",
-   "checkout": "Cakto",
-   "detalhe": "Luminárias Lucrativas em PVC",
-   "id": "luminarias",
-   "maisAntigo": "15/12/2026",
-   "modelagens": [
-    "Luminárias de papel para festas infantis",
-    "Abajures/porta-velas em MDF",
-    "Lanternas sazonais"
-   ],
-   "nome": "Luminárias em PVC",
-   "nota": 70,
-   "pagina": "https://topluminarias.online/",
-   "precoCompleto": "R$27,90",
-   "precoEntrada": "R$10,00",
-   "riscos": "Mínimo de anúncios no mesmo dia, divergência de preço no checkout, segurança elétrica.",
-   "snapshots": [
-    {
-     "anuncios": 8,
-     "data": "2026-12-25",
-     "dia": 0,
-     "videos": 5
-    },
-    {
-     "anuncios": 8,
-     "data": "2026-12-26",
-     "dia": 1,
-     "videos": 5
-    },
-    {
-     "anuncios": 8,
-     "data": "2026-12-27",
-     "dia": 2,
-     "videos": 5
-    },
-    {
-     "dia": 3,
-     "data": "2026-12-28",
-     "anuncios": 8,
-     "videos": 5
-    },
-    {
-     "dia": 4,
-     "data": "2026-12-29",
-     "anuncios": 5,
-     "videos": 2
-    }
-   ],
-   "status": "caindo",
-   "videos": 2,
-   "lote": "2026-12-25"
-  },
-  {
-   "id": "mostra-literaria",
-   "nome": "Projeto Mostra Literária Encantada",
-   "detalhe": "Patricia Silva Santos",
-   "nota": 85,
-   "anunciosProduto": 26,
-   "anunciosAnunciante": "29",
-   "videos": 19,
-   "maisAntigo": "14/12/2026",
-   "precoEntrada": "R$10,00",
-   "precoCompleto": "R$22,90",
-   "checkout": "Cakto",
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Mostra%20Liter%C3%A1ria%22&search_type=keyword_exact_phrase&media_type=all",
-   "pagina": "https://mostraliterariaencantada.portalcriativo.online/",
-   "modelagens": [
-    "Mostra enxuta EI+Fund I",
-    "Semana da Leitura/Feira do Livro",
-    "Sarau/Noite de Autógrafos"
-   ],
-   "riscos": "Sazonalidade escolar, 29 criativos = saturação/cópia, direitos autorais dos textos.",
-   "lote": "2026-12-26",
-   "status": "caindo",
-   "snapshots": [
-    {
-     "dia": 0,
-     "data": "2026-12-26",
-     "anuncios": 29,
-     "videos": 19
-    },
-    {
-     "dia": 1,
-     "data": "2026-12-27",
-     "anuncios": 26,
-     "videos": 19
-    }
-   ]
-  },
-  {
-   "id": "slides-quimica",
-   "nome": "+300 Slides de Química",
-   "detalhe": "Química na Prática",
-   "nota": 84,
-   "anunciosProduto": 21,
-   "anunciosAnunciante": "~21",
-   "videos": 21,
-   "maisAntigo": "10/12/2026",
-   "precoEntrada": "R$10,00",
-   "precoCompleto": "R$23,90",
-   "checkout": "Cakto",
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1536028632921491&search_type=page&media_type=all",
-   "pagina": "https://slides-de-quimica-taupe.vercel.app/",
-   "modelagens": [
-    "+300 Slides de Física",
-    "Slides de Biologia ENEM por tema",
-    "Slides de Matemática Fundamental por bimestre"
-   ],
-   "riscos": "Família \"na Prática\" repete o molde em várias matérias, saturação próxima.",
-   "lote": "2026-12-26",
-   "status": "escalando",
-   "snapshots": [
-    {
-     "dia": 0,
-     "data": "2026-12-26",
-     "anuncios": 21,
-     "videos": 19
-    },
-    {
-     "dia": 1,
-     "data": "2026-12-27",
-     "anuncios": 21,
-     "videos": 21
-    }
-   ]
-  },
-  {
-   "id": "caixa-psicopedagoga",
-   "nome": "Caixa da Psicopedagoga",
-   "detalhe": "+250 atividades/fichas PDF",
-   "nota": 83,
-   "anunciosProduto": 22,
-   "anunciosAnunciante": "22",
-   "videos": 13,
-   "maisAntigo": "20/11/2026",
-   "precoEntrada": "R$10,00",
-   "precoCompleto": "R$22,90",
-   "checkout": "Ticto",
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Caixa%20da%20Psicopedagoga%22&search_type=keyword_exact_phrase",
-   "pagina": "https://caixadapsicopedagoga.vercel.app/",
-   "modelagens": [
-    "Caixa da Fonoaudióloga",
-    "Terapeuta ABA/TO",
-    "Professora do AEE"
-   ],
-   "riscos": "Concorrente mesmo nome, alegações clínicas, saturação.",
-   "lote": "2026-12-26",
-   "status": "estavel",
-   "snapshots": [
-    {
-     "dia": 0,
-     "data": "2026-12-26",
-     "anuncios": 22,
-     "videos": 13
-    },
-    {
-     "dia": 1,
-     "data": "2026-12-27",
-     "anuncios": 22,
-     "videos": 13
-    }
-   ]
-  },
-  {
-   "id": "slides-ingles",
-   "nome": "+800 Slides para aulas de Inglês",
-   "detalhe": "Jéssica Oliveira/Alencar",
-   "nota": 82,
-   "anunciosProduto": 16,
-   "anunciosAnunciante": "20",
-   "videos": 16,
-   "maisAntigo": "25/11/2026",
-   "precoEntrada": "R$10,00",
-   "precoCompleto": "R$26,90",
-   "checkout": "Wiapy",
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1079543025232215",
-   "pagina": "https://slides-de-ingles.vercel.app/",
-   "modelagens": [
-    "Slides de Espanhol",
-    "Inglês Fund I",
-    "Kit para particulares"
-   ],
-   "riscos": "Promessa +700/+800/+1.000 inconsistente, depoimentos fictícios.",
-   "lote": "2026-12-26",
-   "status": "caindo",
-   "snapshots": [
-    {
-     "dia": 0,
-     "data": "2026-12-26",
-     "anuncios": 20,
-     "videos": 20
-    },
-    {
-     "dia": 1,
-     "data": "2026-12-27",
-     "anuncios": 16,
-     "videos": 16
-    }
-   ]
-  },
-  {
-   "id": "sem-tela",
-   "nome": "10 Minutos Sem Tela",
-   "detalhe": "+120 Atividades · Fundação Educa Azul",
-   "nota": 81,
-   "anunciosProduto": 9,
-   "anunciosAnunciante": "~19",
-   "videos": 9,
-   "maisAntigo": "03/12/2026",
-   "precoEntrada": "R$9,90",
-   "precoCompleto": "R$29,90",
-   "checkout": "Kirvano",
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Funda%C3%A7%C3%A3o%20Educa%20Azul%22&search_type=keyword_exact_phrase&media_type=all",
-   "pagina": "https://fundacaoeducaazul.site/",
-   "modelagens": [
-    "Por faixa etária",
-    "Sala de aula",
-    "Férias/viagem"
-   ],
-   "riscos": "Claims TDAH/autismo/\"7 dias\", marca \"Fundação\", taxa no checkout.",
-   "lote": "2026-12-26",
-   "status": "caindo",
-   "snapshots": [
-    {
-     "dia": 0,
-     "data": "2026-12-26",
-     "anuncios": 11,
-     "videos": 11
-    },
-    {
-     "dia": 1,
-     "data": "2026-12-27",
-     "anuncios": 9,
-     "videos": 9
-    }
-   ]
-  },
-  {
-   "id": "codigo-penal",
-   "nome": "Código Penal Explicado",
-   "detalhe": "361 artigos em português simples · Marina Alves",
-   "nota": 79,
-   "anunciosProduto": 11,
-   "anunciosAnunciante": "~16",
-   "videos": 7,
-   "maisAntigo": "05/11/2026",
-   "precoEntrada": "R$10,00",
-   "precoCompleto": "R$27,00",
-   "checkout": "Lowify",
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1275680388966289&search_type=page&media_type=all",
-   "pagina": "https://universodoconhecimento.shop/codigo-penal/",
-   "modelagens": [
-    "CPP explicado",
-    "CLT explicada",
-    "CTB/ECA linguagem simples"
-   ],
-   "riscos": "Revisão/atualização jurídica, concorrência de preparatórios.",
-   "lote": "2026-12-26",
-   "status": "estavel",
-   "snapshots": [
-    {
-     "dia": 0,
-     "data": "2026-12-26",
-     "anuncios": 11,
-     "videos": 6
-    },
-    {
-     "dia": 1,
-     "data": "2026-12-27",
-     "anuncios": 11,
-     "videos": 7
-    }
-   ]
-  },
-  {
-   "id": "biblioteca-caminhoes",
-   "nome": "Biblioteca Técnica de Caminhões",
-   "detalhe": "Manuais/diagramas elétricos",
-   "nota": 78,
-   "anunciosProduto": 21,
-   "anunciosAnunciante": "18",
-   "videos": 21,
-   "maisAntigo": "06/12/2026",
-   "precoEntrada": "R$10,00",
-   "precoCompleto": "R$27,00",
-   "checkout": "Wiapy",
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1390424357481869",
-   "pagina": "https://bibliotecadecaminhoes.com.br/",
-   "modelagens": [
-    "Motos",
-    "Máquinas Agrícolas",
-    "Ônibus/Vans"
-   ],
-   "riscos": "Direitos autorais de manuais de montadoras, claim \"12.000+ arquivos\".",
-   "lote": "2026-12-26",
-   "status": "escalando",
-   "snapshots": [
-    {
-     "dia": 0,
-     "data": "2026-12-26",
-     "anuncios": 18,
-     "videos": 18
-    },
-    {
-     "dia": 1,
-     "data": "2026-12-27",
-     "anuncios": 21,
-     "videos": 21
-    }
-   ]
-  },
-  {
-   "id": "estudos-biblicos-adolescentes",
-   "nome": "52 Estudos Bíblicos para Líderes de Adolescentes",
-   "detalhe": "Estudos prontos para igreja",
-   "nota": 78,
-   "anunciosProduto": 13,
-   "anunciosAnunciante": "13",
-   "videos": 13,
-   "maisAntigo": "08/12/2026",
-   "precoEntrada": "R$10,00",
-   "precoCompleto": "R$29,00",
-   "checkout": "Kavoo",
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&q=%2252%20estudos%20b%C3%ADblicos%22&search_type=keyword_exact_phrase",
-   "pagina": "https://estudosbiblicosadolescentes.online/",
-   "modelagens": [
-    "Jovens universitários",
-    "Casais",
-    "EBD pré-adolescentes"
-   ],
-   "riscos": "Histórico curto, concentração em 24/12, revisão doutrinária.",
-   "lote": "2026-12-26",
-   "status": "estavel",
-   "snapshots": [
-    {
-     "dia": 0,
-     "data": "2026-12-26",
-     "anuncios": 13,
-     "videos": 13
-    },
-    {
-     "dia": 1,
-     "data": "2026-12-27",
-     "anuncios": 13,
-     "videos": 13
-    }
-   ]
-  },
-  {
-   "id": "planos-hidroginastica",
-   "nome": "+300 Planos de Aula de Hidroginástica",
-   "detalhe": "Jane Dantas",
-   "nota": 77,
-   "anunciosProduto": 20,
-   "anunciosAnunciante": "13",
-   "videos": 20,
-   "maisAntigo": "13/12/2026",
-   "precoEntrada": "R$9,99",
-   "precoCompleto": "R$27,00",
-   "checkout": "Wiapy",
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=697157623491059",
-   "pagina": "https://planos-de-hidroginastica.vercel.app/",
-   "modelagens": [
-    "Idosos 60+",
-    "Pilates/funcional idosos",
-    "Alongamento para professores"
-   ],
-   "riscos": "Muito nova, impressões baixas, copy repetida.",
-   "lote": "2026-12-26",
-   "status": "escalando",
-   "snapshots": [
-    {
-     "dia": 0,
-     "data": "2026-12-26",
-     "anuncios": 13,
-     "videos": 12
-    },
-    {
-     "dia": 1,
-     "data": "2026-12-27",
-     "anuncios": 20,
-     "videos": 20
-    }
-   ]
-  },
-  {
-   "id": "retrato-croche",
-   "nome": "Retrato em Crochê",
-   "detalhe": "Ateliê Mãos de Fada",
-   "nota": 76,
-   "anunciosProduto": 11,
-   "anunciosAnunciante": "14",
-   "videos": 5,
-   "maisAntigo": "20/11/2026",
-   "precoEntrada": "R$10,90",
-   "precoCompleto": "R$29,90",
-   "checkout": "Applefy",
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Retrato%20em%20Croch%C3%AA%22&search_type=keyword_exact_phrase&media_type=all",
-   "pagina": "https://retratoemcroche.applefy.pro/",
-   "modelagens": [
-    "Retrato de pet",
-    "Casal/bebê manta",
-    "Ponto cruz/bordado"
-   ],
-   "riscos": "Exige gerador foto→gráfico, qualidade da conversão, direitos sobre fotos.",
-   "lote": "2026-12-26",
-   "status": "caindo",
-   "snapshots": [
-    {
-     "dia": 0,
-     "data": "2026-12-26",
-     "anuncios": 14,
-     "videos": 6
-    },
-    {
-     "dia": 1,
-     "data": "2026-12-27",
-     "anuncios": 11,
-     "videos": 5
-    }
-   ]
-  },
-  {
-   "id": "primeira-semana-pronta",
-   "nome": "Primeira Semana Pronta — Educação Infantil",
-   "detalhe": "Prof. Luciana Martins",
-   "nota": 82,
-   "anunciosProduto": 21,
-   "anunciosAnunciante": "21",
-   "videos": 18,
-   "maisAntigo": "16/12/2026",
-   "precoEntrada": "R$9,90",
-   "precoCompleto": "R$24,90",
-   "checkout": "Cakto",
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1459149577283982&search_type=page",
-   "pagina": "https://primeirasemanapronta.online/",
-   "modelagens": [
-    "Primeira Semana Berçário/Creche (0–3 anos)",
-    "Primeira Semana Ensino Fundamental I",
-    "Volta às Aulas 2º semestre / adaptação de alunos novos"
-   ],
-   "riscos": "Sazonalidade forte (pico jan/fev), concorrência de kits de volta às aulas, direitos de ilustrações.",
-   "lote": "2026-12-27",
-   "status": "nova",
-   "snapshots": [
-    {
-     "dia": 0,
-     "data": "2026-12-27",
-     "anuncios": 21,
-     "videos": 18
-    }
-   ]
-  },
-  {
-   "id": "matematica-4-operacoes",
-   "nome": "Matemática 4 Operações (1º ao 5º ano)",
-   "detalhe": "Lição Kids",
-   "nota": 85,
-   "anunciosProduto": 9,
-   "anunciosAnunciante": "~28 (vários produtos)",
-   "videos": 9,
-   "maisAntigo": "17/11/2026",
-   "precoEntrada": "R$10,00",
-   "precoCompleto": "R$27,00",
-   "checkout": "Alfacademi",
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&q=%22Li%C3%A7%C3%A3o%20Kids%22&search_type=keyword_exact_phrase",
-   "pagina": "https://matematica.licaokids.com.br/",
-   "modelagens": [
-    "Frações e decimais 4º–5º ano com gabarito",
-    "Problemas de matemática do cotidiano 1º–5º ano",
-    "Tabuada + contas armadas em níveis"
-   ],
-   "riscos": "Nicho saturado de apostilas infantis; anunciante com catálogo amplo pode rotacionar criativos.",
-   "lote": "2026-12-28",
-   "status": "nova",
-   "snapshots": [
-    {
-     "dia": 0,
-     "data": "2026-12-28",
-     "anuncios": 9,
-     "videos": 9
-    }
-   ]
-  },
-  {
-   "id": "mini-calendarios-2027",
-   "nome": "+300 Mini Calendários Personalizados 2027",
-   "detalhe": "Mega Arte Papelaria",
-   "nota": 77,
-   "anunciosProduto": 10,
-   "anunciosAnunciante": "10",
-   "videos": 10,
-   "maisAntigo": "17/12/2026",
-   "precoEntrada": "R$10,00",
-   "precoCompleto": "R$22,90",
-   "checkout": "GGCheckout",
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22vers%C3%ADculos%20para%20imprimir%22&search_type=keyword_exact_phrase&media_type=all",
-   "pagina": "https://caminhovivamelhor.com.br/minicalendarios/",
-   "modelagens": [
-    "Mini calendários 2027 por profissão para brindes",
-    "Versão cristã com versículo e oração mensal",
-    "Kit revenda janeiro: mini calendário + bloquinho + embalagem"
-   ],
-   "riscos": "Sazonalidade extrema dez–jan (produto datado 2027); escala de anúncios de 2 dias; saturação em papelaria.",
-   "lote": "2026-12-28",
-   "status": "nova",
-   "snapshots": [
-    {
-     "dia": 0,
-     "data": "2026-12-28",
-     "anuncios": 10,
-     "videos": 10
-    }
-   ]
-  },
-  {
-   "id": "gramatica-com-filmes",
-   "nome": "Kit Gramática com Filmes (6º ao 9º ano)",
-   "detalhe": "Nexo do Saber / Atividades Diversas",
-   "nota": 77,
-   "anunciosProduto": 10,
-   "anunciosAnunciante": "10",
-   "videos": 7,
-   "maisAntigo": "25/12/2026",
-   "precoEntrada": "R$10,00",
-   "precoCompleto": "R$24,90",
-   "checkout": "Próprio (total exibiu R$0,00)",
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&q=%22Gram%C3%A1tica%20com%20Filmes%22&search_type=keyword_exact_phrase",
-   "pagina": "https://gramaticaemfilmes.atividadesdiversas.online/",
-   "modelagens": [
-    "Interpretação de texto com filmes 6º–9º ano",
-    "Gramática com séries/desenhos 4º–5º ano",
-    "Literatura brasileira com filmes + questões estilo prova"
-   ],
-   "riscos": "Oferta de 3 dias (pode ser teste); checkout exibiu total R$0,00; direitos de imagem de filmes.",
-   "lote": "2026-12-28",
-   "status": "nova",
-   "snapshots": [
-    {
-     "dia": 0,
-     "data": "2026-12-28",
-     "anuncios": 10,
-     "videos": 7
-    }
-   ]
-  },
-  {
-   "id": "arte-sem-improviso",
-   "nome": "Arte Sem Improviso — Aulas de Arte Prontas",
-   "detalhe": "Adalgisa mendes · Fundamental 1",
-   "nota": 72,
-   "anunciosProduto": 8,
-   "anunciosAnunciante": "8",
-   "videos": 6,
-   "maisAntigo": "23/12/2026",
-   "precoEntrada": "R$10,99",
-   "precoCompleto": "R$29,99",
-   "checkout": "Cakto",
-   "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22aulas%20de%20arte%20prontas%22&search_type=keyword_exact_phrase&media_type=all",
-   "pagina": "https://arte-sem-improviso-nova.netlify.app/",
-   "modelagens": [
-    "Arte Sem Improviso Fundamental 2/médio",
-    "Música/teatro/dança prontos BNCC",
-    "Educação física sem improviso anos iniciais"
-   ],
-   "riscos": "Oferta de 5 dias pode ser teste; página Netlify; concorrência de slides prontos.",
-   "lote": "2026-12-28",
-   "status": "nova",
-   "snapshots": [
-    {
-     "dia": 0,
-     "data": "2026-12-28",
-     "anuncios": 8,
-     "videos": 6
-    }
-   ]
-  }
- ],
- "periodo": "25 a 30/12/2026",
- "proximaConferencia": "30/12/2026 por volta das 11h20 (veredito final)",
- "resumoDoDia": "Dia 4 (29/12/2026): nenhuma zerou e só o Portal da Pedagogia teve anúncio iniciado hoje (manteve 30 representados, 1 novo de 29/12). Estáveis: Engenhocas 13, Kit Berçário 17, Moldes de Santo 30, Apostila Contagem 3 e Geladinhos 18 (anunciante geral ~280→~400 em outros produtos). Manual Mecânico ganhou 4 cards de 28/12, mas caiu para 22 representados por saída de antigos. Caíram Fichas Odonto 19→13, Minibooks 10 cards→7 (com 1 novo de 28/12) e Luminárias 8→5. Todas as páginas no ar e checkouts abrindo; preços iguais, exceto o avulso do Minibooks não exibido hoje. Paginação travou em Kit Berçário, Moldes, Apostila, Geladinhos (filtro) e Portal. Veredito final amanhã, 30/12.",
- "schema": 1,
- "titulo": "Radar das 10 Ofertas",
- "totalDias": 5,
- "veredito": ""
+  ],
+  "periodo": "25 a 30/12/2026",
+  "proximaConferencia": "30/12/2026 por volta das 11h20 (veredito final)",
+  "resumoDoDia": "Dia 4 (29/12/2026): nenhuma zerou e só o Portal da Pedagogia teve anúncio iniciado hoje (manteve 30 representados, 1 novo de 29/12). Estáveis: Engenhocas 13, Kit Berçário 17, Moldes de Santo 30, Apostila Contagem 3 e Geladinhos 18 (anunciante geral ~280→~400 em outros produtos). Manual Mecânico ganhou 4 cards de 28/12, mas caiu para 22 representados por saída de antigos. Caíram Fichas Odonto 19→13, Minibooks 10 cards→7 (com 1 novo de 28/12) e Luminárias 8→5. Todas as páginas no ar e checkouts abrindo; preços iguais, exceto o avulso do Minibooks não exibido hoje. Paginação travou em Kit Berçário, Moldes, Apostila, Geladinhos (filtro) e Portal. Veredito final amanhã, 30/12.",
+  "schema": 1,
+  "titulo": "Radar das 10 Ofertas",
+  "totalDias": 5,
+  "veredito": ""
 }
