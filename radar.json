@@ -1,6 +1,6 @@
 {
- "atualizadoEm": "2026-12-28",
- "diaAtual": 3,
+ "atualizadoEm": "2026-12-29",
+ "diaAtual": 4,
  "diario": [
   {
    "data": "2026-12-25",
@@ -21,6 +21,11 @@
    "data": "2026-12-28",
    "dia": 3,
    "resumo": "Dia 3 (28/12/2026): Geladinhos escalou forte 8→18 (1 novo de 27/12 + 10 novos de 28/12, 18/18 em vídeo) e Moldes de Santo 27→30 (3 novos de hoje; anunciante ~110→~180 em outros produtos). Manual Mecânico voltou a anunciar após 2 dias zerado: ~23 anúncios em 20 cards, criativos antigos reativados e 4 cards de 26/12. Caíram Apostila Contagem 14→3 (sumiram os de imagem de 13/12) e Engenhocas 19→13 (apesar de 1 novo de 27/12). Estáveis: Kit Berçário 17, Fichas Odonto 19, Minibooks 10 cards (~12 representados), Portal da Pedagogia 30 representados e Luminárias 8. Todas as páginas no ar, preços iguais e checkouts abrindo; paginação travou só em Kit Berçário e Moldes, com rotas alternativas."
+  },
+  {
+   "data": "2026-12-29",
+   "dia": 4,
+   "resumo": "Dia 4 (29/12/2026): nenhuma zerou e só o Portal da Pedagogia teve anúncio iniciado hoje (manteve 30 representados, 1 novo de 29/12). Estáveis: Engenhocas 13, Kit Berçário 17, Moldes de Santo 30, Apostila Contagem 3 e Geladinhos 18 (anunciante geral ~280→~400 em outros produtos). Manual Mecânico ganhou 4 cards de 28/12, mas caiu para 22 representados por saída de antigos. Caíram Fichas Odonto 19→13, Minibooks 10 cards→7 (com 1 novo de 28/12) e Luminárias 8→5. Todas as páginas no ar e checkouts abrindo; preços iguais, exceto o avulso do Minibooks não exibido hoje. Paginação travou em Kit Berçário, Moldes, Apostila, Geladinhos (filtro) e Portal. Veredito final amanhã, 30/12."
   }
  ],
  "ofertas": [
@@ -67,14 +72,20 @@
      "data": "2026-12-28",
      "anuncios": 13,
      "videos": 13
+    },
+    {
+     "dia": 4,
+     "data": "2026-12-29",
+     "anuncios": 13,
+     "videos": 13
     }
    ],
-   "status": "caindo",
+   "status": "estavel",
    "videos": 13,
    "lote": "2026-12-25"
   },
   {
-   "anunciosAnunciante": "~31 (busca, c/ terceiros)",
+   "anunciosAnunciante": "~30 (busca, c/ terceiros)",
    "anunciosProduto": 17,
    "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&q=Tia%20Lili%20Educa%C3%A7%C3%A3o%20Infantil&search_type=keyword_unordered",
    "checkout": "Cakto",
@@ -114,6 +125,12 @@
     {
      "dia": 3,
      "data": "2026-12-28",
+     "anuncios": 17,
+     "videos": 8
+    },
+    {
+     "dia": 4,
+     "data": "2026-12-29",
      "anuncios": 17,
      "videos": 8
     }
@@ -165,15 +182,21 @@
      "data": "2026-12-28",
      "anuncios": 30,
      "videos": 17
+    },
+    {
+     "dia": 4,
+     "data": "2026-12-29",
+     "anuncios": 30,
+     "videos": 17
     }
    ],
-   "status": "escalando",
+   "status": "estavel",
    "videos": 17,
    "lote": "2026-12-25"
   },
   {
-   "anunciosAnunciante": "~23",
-   "anunciosProduto": 23,
+   "anunciosAnunciante": "~22",
+   "anunciosProduto": 22,
    "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&search_type=page&view_all_page_id=1352210507966083",
    "checkout": "Wiapy",
    "detalhe": "Acervodemanuais.tec",
@@ -214,14 +237,20 @@
      "data": "2026-12-28",
      "anuncios": 23,
      "videos": 14
+    },
+    {
+     "dia": 4,
+     "data": "2026-12-29",
+     "anuncios": 22,
+     "videos": 18
     }
    ],
-   "status": "escalando",
-   "videos": 14,
+   "status": "estavel",
+   "videos": 18,
    "lote": "2026-12-25"
   },
   {
-   "anunciosAnunciante": "~31",
+   "anunciosAnunciante": "~41 (busca, c/ terceiros)",
    "anunciosProduto": 3,
    "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Prefeitura%20de%20Contagem%22&search_type=keyword_exact_phrase&media_type=all",
    "checkout": "Wiapy",
@@ -263,14 +292,20 @@
      "data": "2026-12-28",
      "anuncios": 3,
      "videos": 3
+    },
+    {
+     "dia": 4,
+     "data": "2026-12-29",
+     "anuncios": 3,
+     "videos": 3
     }
    ],
-   "status": "caindo",
+   "status": "estavel",
    "videos": 3,
    "lote": "2026-12-25"
   },
   {
-   "anunciosAnunciante": "~280",
+   "anunciosAnunciante": "~400",
    "anunciosProduto": 18,
    "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=235850109592181",
    "checkout": "Wiapy",
@@ -306,15 +341,21 @@
      "data": "2026-12-28",
      "anuncios": 18,
      "videos": 18
+    },
+    {
+     "dia": 4,
+     "data": "2026-12-29",
+     "anuncios": 18,
+     "videos": 18
     }
    ],
-   "status": "escalando",
+   "status": "estavel",
    "videos": 18,
    "lote": "2026-12-25"
   },
   {
-   "anunciosAnunciante": "~22",
-   "anunciosProduto": 19,
+   "anunciosAnunciante": "~13",
+   "anunciosProduto": 13,
    "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=103060451081597",
    "checkout": "Cakto",
    "detalhe": "Instrumentais e bandejas — Mary Barbosa",
@@ -355,15 +396,21 @@
      "data": "2026-12-28",
      "anuncios": 19,
      "videos": 19
+    },
+    {
+     "dia": 4,
+     "data": "2026-12-29",
+     "anuncios": 13,
+     "videos": 13
     }
    ],
-   "status": "estavel",
-   "videos": 19,
+   "status": "caindo",
+   "videos": 13,
    "lote": "2026-12-25"
   },
   {
-   "anunciosAnunciante": "~12 representados",
-   "anunciosProduto": 10,
+   "anunciosAnunciante": "~7",
+   "anunciosProduto": 7,
    "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Patamundo%22&search_type=keyword_exact_phrase&media_type=all",
    "checkout": "Kiwify",
    "detalhe": "Criative Mundo",
@@ -379,7 +426,7 @@
    "pagina": "https://criativemundo.lovable.app/minibooks",
    "precoCompleto": "R$24,90",
    "precoEntrada": "R$8,90",
-   "riscos": "Teste de montagem, arte própria, abaixo do ideal de 15 anúncios. Anúncio novo em 27/12/2026 (9→10).",
+   "riscos": "Teste de montagem, arte própria. Caiu para 7 em 29/12 (1 novo de 28/12); preço avulso não exibido na página em 29/12, completo R$24,90 confirmado.",
    "snapshots": [
     {
      "anuncios": 10,
@@ -404,14 +451,20 @@
      "data": "2026-12-28",
      "anuncios": 10,
      "videos": 10
+    },
+    {
+     "dia": 4,
+     "data": "2026-12-29",
+     "anuncios": 7,
+     "videos": 7
     }
    ],
-   "status": "estavel",
-   "videos": 10,
+   "status": "caindo",
+   "videos": 7,
    "lote": "2026-12-25"
   },
   {
-   "anunciosAnunciante": "~34",
+   "anunciosAnunciante": "~56",
    "anunciosProduto": 30,
    "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1317235804801190",
    "checkout": "Cakto",
@@ -453,6 +506,12 @@
      "data": "2026-12-28",
      "anuncios": 30,
      "videos": 9
+    },
+    {
+     "dia": 4,
+     "data": "2026-12-29",
+     "anuncios": 30,
+     "videos": 9
     }
    ],
    "status": "estavel",
@@ -460,8 +519,8 @@
    "lote": "2026-12-25"
   },
   {
-   "anunciosAnunciante": "~8",
-   "anunciosProduto": 8,
+   "anunciosAnunciante": "~5",
+   "anunciosProduto": 5,
    "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=294003273802623",
    "checkout": "Cakto",
    "detalhe": "Luminárias Lucrativas em PVC",
@@ -502,10 +561,16 @@
      "data": "2026-12-28",
      "anuncios": 8,
      "videos": 5
+    },
+    {
+     "dia": 4,
+     "data": "2026-12-29",
+     "anuncios": 5,
+     "videos": 2
     }
    ],
-   "status": "estavel",
-   "videos": 5,
+   "status": "caindo",
+   "videos": 2,
    "lote": "2026-12-25"
   },
   {
@@ -1035,8 +1100,8 @@
   }
  ],
  "periodo": "25 a 30/12/2026",
- "proximaConferencia": "29/12/2026 por volta das 11h20",
- "resumoDoDia": "Dia 3 (28/12/2026): Geladinhos escalou forte 8→18 (1 novo de 27/12 + 10 novos de 28/12, 18/18 em vídeo) e Moldes de Santo 27→30 (3 novos de hoje; anunciante ~110→~180 em outros produtos). Manual Mecânico voltou a anunciar após 2 dias zerado: ~23 anúncios em 20 cards, criativos antigos reativados e 4 cards de 26/12. Caíram Apostila Contagem 14→3 (sumiram os de imagem de 13/12) e Engenhocas 19→13 (apesar de 1 novo de 27/12). Estáveis: Kit Berçário 17, Fichas Odonto 19, Minibooks 10 cards (~12 representados), Portal da Pedagogia 30 representados e Luminárias 8. Todas as páginas no ar, preços iguais e checkouts abrindo; paginação travou só em Kit Berçário e Moldes, com rotas alternativas.",
+ "proximaConferencia": "30/12/2026 por volta das 11h20 (veredito final)",
+ "resumoDoDia": "Dia 4 (29/12/2026): nenhuma zerou e só o Portal da Pedagogia teve anúncio iniciado hoje (manteve 30 representados, 1 novo de 29/12). Estáveis: Engenhocas 13, Kit Berçário 17, Moldes de Santo 30, Apostila Contagem 3 e Geladinhos 18 (anunciante geral ~280→~400 em outros produtos). Manual Mecânico ganhou 4 cards de 28/12, mas caiu para 22 representados por saída de antigos. Caíram Fichas Odonto 19→13, Minibooks 10 cards→7 (com 1 novo de 28/12) e Luminárias 8→5. Todas as páginas no ar e checkouts abrindo; preços iguais, exceto o avulso do Minibooks não exibido hoje. Paginação travou em Kit Berçário, Moldes, Apostila, Geladinhos (filtro) e Portal. Veredito final amanhã, 30/12.",
  "schema": 1,
  "titulo": "Radar das 10 Ofertas",
  "totalDias": 5,
