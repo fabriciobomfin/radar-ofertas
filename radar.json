@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-29",
-  "diaAtual": 4,
+  "atualizadoEm": "2026-12-30",
+  "diaAtual": 5,
   "diario": [
     {
       "data": "2026-12-25",
@@ -26,17 +26,22 @@
       "data": "2026-12-29",
       "dia": 4,
       "resumo": "Dia 4 (29/12/2026): nenhuma zerou e só o Portal da Pedagogia teve anúncio iniciado hoje (manteve 30 representados, 1 novo de 29/12). Estáveis: Engenhocas 13, Kit Berçário 17, Moldes de Santo 30, Apostila Contagem 3 e Geladinhos 18 (anunciante geral ~280→~400 em outros produtos). Manual Mecânico ganhou 4 cards de 28/12, mas caiu para 22 representados por saída de antigos. Caíram Fichas Odonto 19→13, Minibooks 10 cards→7 (com 1 novo de 28/12) e Luminárias 8→5. Todas as páginas no ar e checkouts abrindo; preços iguais, exceto o avulso do Minibooks não exibido hoje. Paginação travou em Kit Berçário, Moldes, Apostila, Geladinhos (filtro) e Portal. Veredito final amanhã, 30/12."
+    },
+    {
+      "data": "2026-12-30",
+      "dia": 5,
+      "resumo": "Dia 5 final (30/12/2026): Engenhocas 13→24 (3 novos de 29/12 + antigos de volta), Portal 30→35 representados lidos aprox. (~52 na busca, paginação travou), Manual 22→20 (14 novos de 29/12), Fichas 13 com 9 novos de 29/12, Minibooks 7 com 2 novos de hoje. Estáveis: Kit Berçário 17, Moldes 30 lidos (~33, paginação travou), Apostila 3, Luminárias 5. Caiu: Geladinhos 18→11 aprox. (sumiram lotes antigos, restam 27–28/12). Nenhuma zerou hoje; páginas no ar, preços iguais e checkouts ok nas 10. Veredito de continuidade (25→30/12/2026): confirmada em Moldes de Santo (28→30 lidos, ~33 na busca), Portal da Pedagogia (31→35 representados lidos aprox.), Mundo das Engenhocas (17→24) e Geladinhos Gourmet (8→11, pico de 18 no Dia 3). Kit Berçário segurou 18→17 sem renovar desde 21/12. Fichas Odontológicas viva encolhendo (19→13, renovou 29/12). Manual Mecânico volátil: zerou nos Dias 1–2 e voltou a 20. Abaixo do mínimo de 8: Minibooks 7, Luminárias 5 e Apostila Contagem 3. Ranking de continuidade: 1 Moldes, 2 Portal, 3 Engenhocas, 4 Kit Berçário, 5 Geladinhos, 6 Fichas, 7 Manual, 8 Minibooks, 9 Luminárias, 10 Apostila. Recomendação: testar Geladinhos primeiro (critério de corte: terminar ≥8, anúncio novo nos últimos 3 dias e produção viável), em teste pequeno com teto de gasto e regra de parada definidos antes; Moldes/Portal/Engenhocas têm continuidade maior, mas produção pesada, direitos de acervo e volume prometido pesam contra."
     }
   ],
   "ofertas": [
     {
-      "anunciosAnunciante": "~13",
-      "anunciosProduto": 13,
+      "anunciosAnunciante": "~24",
+      "anunciosProduto": 24,
       "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=166038876597325",
       "checkout": "GGCheckout",
       "detalhe": "200 projetos de engenharia infantil",
       "id": "engenhocas",
-      "maisAntigo": "16/11/2026",
+      "maisAntigo": "12/11/2026",
       "modelagens": [
         "Experimentos de ciência na cozinha",
         "Brinquedos de papelão para férias/chuva",
@@ -78,14 +83,20 @@
           "data": "2026-12-29",
           "anuncios": 13,
           "videos": 13
+        },
+        {
+          "dia": 5,
+          "data": "2026-12-30",
+          "anuncios": 24,
+          "videos": 21
         }
       ],
-      "status": "estavel",
-      "videos": 13,
+      "status": "escalando",
+      "videos": 21,
       "lote": "2026-12-25"
     },
     {
-      "anunciosAnunciante": "~30 (busca, c/ terceiros)",
+      "anunciosAnunciante": "~24 (busca por frase)",
       "anunciosProduto": 17,
       "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&q=Tia%20Lili%20Educa%C3%A7%C3%A3o%20Infantil&search_type=keyword_unordered",
       "checkout": "Cakto",
@@ -133,6 +144,12 @@
           "data": "2026-12-29",
           "anuncios": 17,
           "videos": 8
+        },
+        {
+          "dia": 5,
+          "data": "2026-12-30",
+          "anuncios": 17,
+          "videos": 8
         }
       ],
       "status": "estavel",
@@ -140,7 +157,7 @@
       "lote": "2026-12-25"
     },
     {
-      "anunciosAnunciante": "~180",
+      "anunciosAnunciante": "~170",
       "anunciosProduto": 30,
       "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1461870187014633",
       "checkout": "Wiapy",
@@ -188,15 +205,21 @@
           "data": "2026-12-29",
           "anuncios": 30,
           "videos": 17
+        },
+        {
+          "dia": 5,
+          "data": "2026-12-30",
+          "anuncios": 30,
+          "videos": 20
         }
       ],
       "status": "estavel",
-      "videos": 17,
+      "videos": 20,
       "lote": "2026-12-25"
     },
     {
-      "anunciosAnunciante": "~22",
-      "anunciosProduto": 22,
+      "anunciosAnunciante": "~20",
+      "anunciosProduto": 20,
       "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&search_type=page&view_all_page_id=1352210507966083",
       "checkout": "Wiapy",
       "detalhe": "Acervodemanuais.tec",
@@ -243,14 +266,20 @@
           "data": "2026-12-29",
           "anuncios": 22,
           "videos": 18
+        },
+        {
+          "dia": 5,
+          "data": "2026-12-30",
+          "anuncios": 20,
+          "videos": 18
         }
       ],
-      "status": "estavel",
+      "status": "caindo",
       "videos": 18,
       "lote": "2026-12-25"
     },
     {
-      "anunciosAnunciante": "~41 (busca, c/ terceiros)",
+      "anunciosAnunciante": "—",
       "anunciosProduto": 3,
       "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Prefeitura%20de%20Contagem%22&search_type=keyword_exact_phrase&media_type=all",
       "checkout": "Wiapy",
@@ -298,6 +327,12 @@
           "data": "2026-12-29",
           "anuncios": 3,
           "videos": 3
+        },
+        {
+          "dia": 5,
+          "data": "2026-12-30",
+          "anuncios": 3,
+          "videos": 3
         }
       ],
       "status": "estavel",
@@ -305,13 +340,13 @@
       "lote": "2026-12-25"
     },
     {
-      "anunciosAnunciante": "~400",
-      "anunciosProduto": 18,
+      "anunciosAnunciante": "~270",
+      "anunciosProduto": 11,
       "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=235850109592181",
       "checkout": "Wiapy",
       "detalhe": "Chef Joyce Ferreira",
       "id": "geladinhos",
-      "maisAntigo": "21/11/2026",
+      "maisAntigo": "27/12/2026",
       "modelagens": [
         "Sacolés alcoólicos/festas",
         "Geladinhos fit/proteicos",
@@ -347,10 +382,16 @@
           "data": "2026-12-29",
           "anuncios": 18,
           "videos": 18
+        },
+        {
+          "dia": 5,
+          "data": "2026-12-30",
+          "anuncios": 11,
+          "videos": 11
         }
       ],
-      "status": "estavel",
-      "videos": 18,
+      "status": "caindo",
+      "videos": 11,
       "lote": "2026-12-25"
     },
     {
@@ -402,9 +443,15 @@
           "data": "2026-12-29",
           "anuncios": 13,
           "videos": 13
+        },
+        {
+          "dia": 5,
+          "data": "2026-12-30",
+          "anuncios": 13,
+          "videos": 13
         }
       ],
-      "status": "caindo",
+      "status": "estavel",
       "videos": 13,
       "lote": "2026-12-25"
     },
@@ -457,15 +504,21 @@
           "data": "2026-12-29",
           "anuncios": 7,
           "videos": 7
+        },
+        {
+          "dia": 5,
+          "data": "2026-12-30",
+          "anuncios": 7,
+          "videos": 7
         }
       ],
-      "status": "caindo",
+      "status": "estavel",
       "videos": 7,
       "lote": "2026-12-25"
     },
     {
-      "anunciosAnunciante": "~56",
-      "anunciosProduto": 30,
+      "anunciosAnunciante": "~64",
+      "anunciosProduto": 35,
       "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1317235804801190",
       "checkout": "Cakto",
       "detalhe": "+25 mil materiais",
@@ -512,10 +565,16 @@
           "data": "2026-12-29",
           "anuncios": 30,
           "videos": 9
+        },
+        {
+          "dia": 5,
+          "data": "2026-12-30",
+          "anuncios": 35,
+          "videos": 12
         }
       ],
-      "status": "estavel",
-      "videos": 9,
+      "status": "escalando",
+      "videos": 12,
       "lote": "2026-12-25"
     },
     {
@@ -567,9 +626,15 @@
           "data": "2026-12-29",
           "anuncios": 5,
           "videos": 2
+        },
+        {
+          "dia": 5,
+          "data": "2026-12-30",
+          "anuncios": 5,
+          "videos": 2
         }
       ],
-      "status": "caindo",
+      "status": "estavel",
       "videos": 2,
       "lote": "2026-12-25"
     },
@@ -1193,10 +1258,10 @@
     }
   ],
   "periodo": "25 a 30/12/2026",
-  "proximaConferencia": "30/12/2026 por volta das 11h20 (veredito final)",
-  "resumoDoDia": "Dia 4 (29/12/2026): nenhuma zerou e só o Portal da Pedagogia teve anúncio iniciado hoje (manteve 30 representados, 1 novo de 29/12). Estáveis: Engenhocas 13, Kit Berçário 17, Moldes de Santo 30, Apostila Contagem 3 e Geladinhos 18 (anunciante geral ~280→~400 em outros produtos). Manual Mecânico ganhou 4 cards de 28/12, mas caiu para 22 representados por saída de antigos. Caíram Fichas Odonto 19→13, Minibooks 10 cards→7 (com 1 novo de 28/12) e Luminárias 8→5. Todas as páginas no ar e checkouts abrindo; preços iguais, exceto o avulso do Minibooks não exibido hoje. Paginação travou em Kit Berçário, Moldes, Apostila, Geladinhos (filtro) e Portal. Veredito final amanhã, 30/12.",
+  "proximaConferencia": "Monitoramento do lote de 25/12 encerrado em 30/12/2026 (veredito entregue)",
+  "resumoDoDia": "Dia 5 final (30/12/2026): Engenhocas 13→24 (3 novos de 29/12 + antigos de volta), Portal 30→35 representados lidos aprox. (~52 na busca, paginação travou), Manual 22→20 (14 novos de 29/12), Fichas 13 com 9 novos de 29/12, Minibooks 7 com 2 novos de hoje. Estáveis: Kit Berçário 17, Moldes 30 lidos (~33, paginação travou), Apostila 3, Luminárias 5. Caiu: Geladinhos 18→11 aprox. (sumiram lotes antigos, restam 27–28/12). Nenhuma zerou hoje; páginas no ar, preços iguais e checkouts ok nas 10.",
   "schema": 1,
   "titulo": "Radar das 10 Ofertas",
   "totalDias": 5,
-  "veredito": ""
+  "veredito": "Veredito de continuidade (25→30/12/2026): confirmada em Moldes de Santo (28→30 lidos, ~33 na busca), Portal da Pedagogia (31→35 representados lidos aprox.), Mundo das Engenhocas (17→24) e Geladinhos Gourmet (8→11, pico de 18 no Dia 3). Kit Berçário segurou 18→17 sem renovar desde 21/12. Fichas Odontológicas viva encolhendo (19→13, renovou 29/12). Manual Mecânico volátil: zerou nos Dias 1–2 e voltou a 20. Abaixo do mínimo de 8: Minibooks 7, Luminárias 5 e Apostila Contagem 3. Ranking de continuidade: 1 Moldes, 2 Portal, 3 Engenhocas, 4 Kit Berçário, 5 Geladinhos, 6 Fichas, 7 Manual, 8 Minibooks, 9 Luminárias, 10 Apostila. Recomendação: testar Geladinhos primeiro (critério de corte: terminar ≥8, anúncio novo nos últimos 3 dias e produção viável), em teste pequeno com teto de gasto e regra de parada definidos antes; Moldes/Portal/Engenhocas têm continuidade maior, mas produção pesada, direitos de acervo e volume prometido pesam contra."
 }
