@@ -1255,6 +1255,99 @@
           "videos": 6
         }
       ]
+    },
+    {
+      "id": "apostila-visual-rede-aerea",
+      "nome": "Apostila Visual de Rede Aérea de Distribuição",
+      "detalhe": "Felipe Silva · estruturas de rede aérea foto+diagrama+material",
+      "nota": 82,
+      "anunciosProduto": 11,
+      "anunciosAnunciante": "11+",
+      "videos": 8,
+      "maisAntigo": "20/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$27,00",
+      "checkout": "Converttus",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=apostila%20visual&search_type=keyword_exact_phrase&media_type=all",
+      "pagina": "https://site.materialconsulta.online/apostila-visual-de-rede-aerea-de-distribuicao/",
+      "modelagens": [
+        "Apostila Visual de Rede Compacta/Spacer por estrutura",
+        "Guia Visual de Subestações de Distribuição para operadores",
+        "Fichas Visuais de Manutenção de Linhas de Transmissão"
+      ],
+      "riscos": "Nicho técnico pequeno; segurança elétrica exige revisão profissional; fotos podem ter direitos de terceiros; escala de só 10 dias.",
+      "lote": "2026-12-30",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-30",
+          "anuncios": 11,
+          "videos": 8
+        }
+      ]
+    },
+    {
+      "id": "conservas-caseiras-lucrativas",
+      "nome": "+300 Conservas Caseiras Lucrativas",
+      "detalhe": "Jeito Certo / Chef Joyce · Fábrica de Conservas",
+      "nota": 80,
+      "anunciosProduto": 8,
+      "anunciosAnunciante": "8",
+      "videos": 8,
+      "maisAntigo": "15/11/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$29,90",
+      "checkout": "Wiven",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22conservas%20caseiras%22&search_type=keyword_exact_phrase&media_type=all",
+      "pagina": "https://conservas.jeitocertoofc.shop/",
+      "modelagens": [
+        "+200 Conservas em Pote para Vender com custo por pote",
+        "Picles e Antepastos Lucrativos + precificação",
+        "Conservas de Legumes para Feiras e Delivery"
+      ],
+      "riscos": "Mesmo operador dos Geladinhos e do Açaí (concentração); checkout Wiven deu 403 na 1ª abertura; segurança alimentar/validade sensível; piso de 8 anúncios.",
+      "lote": "2026-12-30",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-30",
+          "anuncios": 8,
+          "videos": 8
+        }
+      ]
+    },
+    {
+      "id": "acais-no-copo-lucrativos",
+      "nome": "+300 Açaís no Copo Lucrativos",
+      "detalhe": "Sabor de Casa / Chef Joyce · açaí no copo para vender",
+      "nota": 75,
+      "anunciosProduto": 9,
+      "anunciosAnunciante": "9",
+      "videos": 9,
+      "maisAntigo": "29/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$29,90",
+      "checkout": "Wiven",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22receitas%20de%20a%C3%A7a%C3%AD%22&search_type=keyword_exact_phrase&media_type=all",
+      "pagina": "https://conservas.jeitocertoofc.shop/acai/",
+      "modelagens": [
+        "+200 Copos de Açaí Lucrativos 300/500ml com custo por copo",
+        "Açaí no Pote para Delivery + precificação",
+        "Barcas e Copinhos de Açaí para Festas"
+      ],
+      "riscos": "Todos os anúncios de 29/12 (1 dia, sem continuidade); impressões baixas; mesmo operador dos Geladinhos/Conservas; checkout Wiven 403 na 1ª abertura.",
+      "lote": "2026-12-30",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-30",
+          "anuncios": 9,
+          "videos": 9
+        }
+      ]
     }
   ],
   "periodo": "25 a 30/12/2026",
