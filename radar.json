@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30",
+  "atualizadoEm": "2026-12-31",
   "diaAtual": 5,
   "diario": [
     {
@@ -1346,6 +1346,130 @@
           "data": "2026-12-30",
           "anuncios": 9,
           "videos": 9
+        }
+      ]
+    },
+    {
+      "id": "dinamicas-cristas-retiros-jovens",
+      "nome": "+250 Dinâmicas Cristãs para Retiros de Jovens",
+      "detalhe": "Raquel Amorim · dinâmicas cristãs para retiros de jovens",
+      "nota": 82,
+      "anunciosProduto": 24,
+      "anunciosAnunciante": "24",
+      "videos": 24,
+      "maisAntigo": "28/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$29,90",
+      "checkout": "Cakto",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&q=dinamicascultojovensbr.vercel.app&search_type=keyword_exact_phrase",
+      "pagina": "https://dinamicascultojovensbr.vercel.app/",
+      "modelagens": [
+        "Dinâmicas cristãs para retiros/acampamentos de jovens",
+        "Dinâmicas para culto de jovens/célula com ficha de condução",
+        "Gincanas e quebra-gelos bíblicos para adolescentes"
+      ],
+      "riscos": "Só 2 dias de anúncios (28–29/12), impressões baixas por card apesar dos 24 anúncios, subdomínio Vercel, order bumps no checkout. Continuidade de 5 dias não presumida.",
+      "lote": "2026-12-31",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-31",
+          "anuncios": 24,
+          "videos": 24
+        }
+      ]
+    },
+    {
+      "id": "dinamicas-terapia-ocupacional-infantil",
+      "nome": "+500 Dinâmicas de Terapia Ocupacional Infantil",
+      "detalhe": "Fernanda Terapia Ocupacional · dinâmicas de TO infantil",
+      "nota": 79,
+      "anunciosProduto": 11,
+      "anunciosAnunciante": "11",
+      "videos": 8,
+      "maisAntigo": "09/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$27,00",
+      "checkout": "Wiven",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=500%20Din%C3%A2micas%20de%20Terapia%20Ocupacional%20Infantil&search_type=keyword_exact_phrase&media_type=all",
+      "pagina": "https://terapia-ocupacional-dinamicas.lovable.app/",
+      "modelagens": [
+        "Dinâmicas de TO por perfil sensorial",
+        "Fichas de motricidade fina e AVD para clínica/escola",
+        "Circuitos sensoriais prontos por faixa etária"
+      ],
+      "riscos": "Janela curta (09–24/12), order bumps agressivos, clone inativo já circulou, página Lovable fácil de replicar, nicho profissional pequeno. Continuidade de 5 dias não presumida.",
+      "lote": "2026-12-31",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-31",
+          "anuncios": 11,
+          "videos": 8
+        }
+      ]
+    },
+    {
+      "id": "atividades-psicomotricidade-infantil",
+      "nome": "+500 Atividades de Psicomotricidade Infantil",
+      "detalhe": "Renata Oliveira Souza · psicomotricidade infantil",
+      "nota": 74,
+      "anunciosProduto": 10,
+      "anunciosAnunciante": "10",
+      "videos": 7,
+      "maisAntigo": "31/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$29,90",
+      "checkout": "Cakto",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&q=psicomotricidadeinfantill.lovable.app&search_type=keyword_exact_phrase",
+      "pagina": "https://psicomotricidadeinfantill.lovable.app/",
+      "modelagens": [
+        "Atividades de psicomotricidade por habilidade/idade",
+        "Circuitos motores prontos para psicomotricistas",
+        "Fichas de coordenação motora fina/global com cartões visuais"
+      ],
+      "riscos": "Estreia hoje (31/12), sem continuidade observada, impressões baixas, subdomínio Lovable, order bumps. 10 anúncios em 8 cards (1 agrupamento de 3). Continuidade de 5 dias não presumida.",
+      "lote": "2026-12-31",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-31",
+          "anuncios": 10,
+          "videos": 7
+        }
+      ]
+    },
+    {
+      "id": "fisica-na-pratica",
+      "nome": "Física na Prática — +600 Atividades, Experimentos e Desafios",
+      "detalhe": "Juliana Gomes · atividades e experimentos de Física",
+      "nota": 74,
+      "anunciosProduto": 8,
+      "anunciosAnunciante": "8",
+      "videos": 4,
+      "maisAntigo": "20/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$22,90",
+      "checkout": "Kirvano",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&q=%22atividades%20de%20f%C3%ADsica%22&search_type=keyword_exact_phrase",
+      "pagina": "https://fisicanapraticaa.netlify.app/",
+      "modelagens": [
+        "Experimentos de baixo custo por tema com roteiro passo a passo",
+        "Desafios/gincanas de Física prontos",
+        "Planos de aula + listas por nível/ano com gabarito"
+      ],
+      "riscos": "Piso exato de 8 via agrupamentos (8 anúncios em 4 cards), janela curta (20–25/12), Netlify, prova social não verificada, template parecido com oferta de Química inativa (risco clone/PLR). Continuidade de 5 dias não presumida.",
+      "lote": "2026-12-31",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2026-12-31",
+          "anuncios": 8,
+          "videos": 4
         }
       ]
     }
