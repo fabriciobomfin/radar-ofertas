@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31",
+  "atualizadoEm": "2027-01-01",
   "diaAtual": 5,
   "diario": [
     {
@@ -1470,6 +1470,130 @@
           "data": "2026-12-31",
           "anuncios": 8,
           "videos": 4
+        }
+      ]
+    },
+    {
+      "id": "musicalizacao-pronta",
+      "nome": "Musicalização Pronta — +365 Atividades de Musicalização (berçário ao pré)",
+      "detalhe": "Tia Luciana · atividades de musicalização prontas",
+      "nota": 87,
+      "anunciosProduto": 20,
+      "anunciosAnunciante": "20",
+      "videos": 6,
+      "maisAntigo": "22/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$27,00",
+      "checkout": "Wiapy",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22Tia%20Luciana%22&search_type=keyword_exact_phrase&media_type=all",
+      "pagina": "https://musicalizacaopronta.online/",
+      "modelagens": [
+        "365 atividades de movimento/dança pronta para educação infantil",
+        "365 contações/histórias sonoras com áudio no PDF",
+        "365 atividades de artes visuais prontas por dia letivo com frase para relatório"
+      ],
+      "riscos": "Oferta muito nova (anúncios de 22–27/12/2026, continuidade de 5 dias não presumida), promessa de 365 atividades exige produção pesada, áudio em PDF depende de links, depoimentos não verificados.",
+      "lote": "2027-01-01",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2027-01-01",
+          "anuncios": 20,
+          "videos": 6
+        }
+      ]
+    },
+    {
+      "id": "decoupage-em-casa",
+      "nome": "Decoupage em Casa — 500 Estampas Prontas para Imprimir",
+      "detalhe": "Fernanda Harper · estampas de decoupage para imprimir",
+      "nota": 78,
+      "anunciosProduto": 10,
+      "anunciosAnunciante": "10",
+      "videos": 1,
+      "maisAntigo": "07/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$28,00",
+      "checkout": "Wiapy",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=estampas%20prontas&search_type=keyword_exact_phrase&media_type=all",
+      "pagina": "https://vivendodedecoupage.netlify.app/",
+      "modelagens": [
+        "500 estampas decoupage para MDF/caixas com bônus craquelê",
+        "Pack de estampas religiosas para oratórios/lembrancinhas",
+        "Kit vender e presentear com calendário de datas comemorativas para artesãs"
+      ],
+      "riscos": "10 anúncios agrupados num único criativo em vídeo desde 07/12/2026, direitos autorais das estampas, qualidade de impressão caseira variável, página em subdomínio Netlify. Continuidade de 5 dias não presumida.",
+      "lote": "2027-01-01",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2027-01-01",
+          "anuncios": 10,
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "id": "1150-provas-matematica",
+      "nome": "1.150 Provas e Atividades de Matemática (1º ao 5º ano)",
+      "detalhe": "Matemática Pronta · provas e atividades com gabarito",
+      "nota": 77,
+      "anunciosProduto": 11,
+      "anunciosAnunciante": "11",
+      "videos": 8,
+      "maisAntigo": "28/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$27,90",
+      "checkout": "Cakto",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%221.150%20provas%22&search_type=keyword_exact_phrase",
+      "pagina": "https://matematicapronta.pages.dev/",
+      "modelagens": [
+        "1.150 provas/atividades de Português 1º–5º com gabarito",
+        "Pack de Ciências/História-Geografia 1º–5º por série/BNCC",
+        "Matemática 6º–9º em provas por bimestre/conteúdo"
+      ],
+      "riscos": "Todos os 11 anúncios concentrados em 28/12/2026 (pode ser teste massivo, continuidade não presumida), nicho de packs de matemática saturado, taxa de R$0,99 no checkout, claim de 1.150 precisa de lastro.",
+      "lote": "2027-01-01",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2027-01-01",
+          "anuncios": 11,
+          "videos": 8
+        }
+      ]
+    },
+    {
+      "id": "slides-geografia-2027",
+      "nome": "+300 Slides de Geografia 2027",
+      "detalhe": "Geografia na Prática · slides editáveis 6º ano ao Ensino Médio",
+      "nota": 77,
+      "anunciosProduto": 8,
+      "anunciosAnunciante": "8",
+      "videos": 2,
+      "maisAntigo": "30/12/2026",
+      "precoEntrada": "R$10,00",
+      "precoCompleto": "R$29,90",
+      "checkout": "Lowify",
+      "biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22slides%20de%20geografia%22&search_type=keyword_exact_phrase",
+      "pagina": "https://slidesgeografia.lovable.app/geografia-pronta.html",
+      "modelagens": [
+        "+300 Slides de História 6º–EM editáveis",
+        "+300 Slides de Ciências/Biologia por série",
+        "Slides de Português/Literatura 6º–EM com atividades e gabarito"
+      ],
+      "riscos": "Janela curtíssima de anúncios (30–31/12/2026, continuidade não presumida), concorrente direto no mesmo termo, página em subdomínio Lovable, diferenciação baixa entre packs de slides.",
+      "lote": "2027-01-01",
+      "status": "nova",
+      "snapshots": [
+        {
+          "dia": 0,
+          "data": "2027-01-01",
+          "anuncios": 8,
+          "videos": 2
         }
       ]
     }
